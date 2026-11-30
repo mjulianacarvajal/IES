@@ -37,6 +37,14 @@ def field(label, control):
                     style={"flex": 1, "minWidth": "180px"})
 
 
+def methodology_card(title, items):
+    return html.Div([
+        html.H4(title, style={"marginTop": 0}),
+        html.Ul([html.Li(item, style={"marginBottom": "8px"}) for item in items],
+                style={"paddingLeft": "20px", "marginBottom": 0}),
+    ], style={**CARD, "padding": "16px"})
+
+
 filters = html.Div([
     field("País", dcc.Dropdown(countries, [], multi=True, id="f-country", placeholder="Todos")),
     field("Nivel", dcc.Dropdown(levels, [], multi=True, id="f-level", placeholder="Todos")),
@@ -76,6 +84,55 @@ tab_analysis = html.Div([
              style={"display": "grid", "gridTemplateColumns": "1fr 1fr", "gap": "12px"}),
     dcc.Graph(id="g-corr"),
 ])
+
+tab_methodology = html.Div([
+    html.P(
+        "Resumen del proceso utilizado para analizar y estimar los costos de estudiar "
+        "en el extranjero.",
+        style={"color": "#555", "margin": "4px 0 0"},
+    ),
+    html.Div([
+        methodology_card("1. Preparación de los datos", [
+            "Se cargan y limpian los registros; los valores numéricos faltantes se "
+            "completan con la mediana y los categóricos con “Desconocido”.",
+            "El costo total se calcula en USD: matrícula y arriendo durante la duración "
+            "del programa, seguro anual y tarifa de visa.",
+        ]),
+        methodology_card("2. Análisis exploratorio", [
+            "Se calculan estadísticas descriptivas y correlaciones entre variables "
+            "numéricas.",
+            "Se comparan costos por país, programa y nivel, y se exploran con gráficos "
+            "y el mapa interactivo.",
+        ]),
+        methodology_card("3. Predicción de costos", [
+            "Las variables numéricas se escalan y las categóricas se codifican con "
+            "OneHotEncoder; la evaluación usa una partición de entrenamiento y prueba "
+            "de 80/20.",
+            "Se comparan Ridge, Random Forest y Gradient Boosting con MAE, RMSE y R²; "
+            "el modelo con mayor R² se utiliza en la predicción del dashboard.",
+            "También se evalúa una red neuronal por separado, con capas densas y "
+            "detención temprana.",
+        ]),
+        methodology_card("4. Segmentación", [
+            "K-Means agrupa los registros según matrícula, arriendo, duración y costo "
+            "total, después de escalar esas variables.",
+            "Se prueban k=3, 5 y 7; el coeficiente Silhouette permite comparar la "
+            "cohesión y separación de los grupos.",
+        ]),
+    ], style={"display": "grid", "gridTemplateColumns": "repeat(auto-fit, minmax(280px, 1fr))",
+              "gap": "12px"}),
+    html.Div([
+        html.H4("Interpretación y alcance", style={"marginTop": 0}),
+        html.P(
+            "Un R² más alto indica que el modelo explica una mayor proporción de la "
+            "variabilidad observada; MAE y RMSE expresan el tamaño del error en USD, "
+            "por lo que valores menores son preferibles. Los costos extremos pueden "
+            "influir en el ajuste y en las métricas: las predicciones deben leerse como "
+            "estimaciones para los datos disponibles, no como garantías de costo.",
+            style={"marginBottom": 0},
+        ),
+    ], style={**CARD, "padding": "16px"}),
+], style={"display": "grid", "gap": "12px", "marginTop": "12px"})
 
 
 def num_input(id_, label, value, step=1):
@@ -129,6 +186,7 @@ app.layout = html.Div([
     dcc.Tabs([
         dcc.Tab(tab_map, label="Mapa", style={"padding": "8px"}, selected_style={"padding": "8px"}),
         dcc.Tab(tab_analysis, label="Análisis"),
+        dcc.Tab(tab_methodology, label="Metodología"),
         dcc.Tab(tab_models, label="Modelos y predicción"),
         dcc.Tab(tab_data, label="Datos"),
     ]),
