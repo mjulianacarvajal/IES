@@ -1,0 +1,564 @@
+Country,City,lat,lon
+USA,Cambridge,42.3751,-71.10561
+UK,London,51.50853,-0.12574
+Canada,Toronto,43.70643,-79.39864
+Australia,Melbourne,-37.814,144.96332
+Germany,Munich,48.13743,11.57549
+Japan,Tokyo,35.6895,139.69171
+Netherlands,Amsterdam,52.37403,4.88969
+Singapore,Singapore,1.28967,103.85007
+France,Paris,48.85341,2.3488
+Switzerland,Zurich,47.36667,8.55
+Sweden,Stockholm,59.32938,18.06871
+Denmark,Copenhagen,55.67594,12.56553
+China,Beijing,39.9075,116.39723
+South Korea,Seoul,37.566,126.9784
+Ireland,Dublin,53.33306,-6.24889
+South Korea,Busan,35.10168,129.03004
+New Zealand,Auckland,-36.84853,174.76349
+Austria,Vienna,48.20849,16.37208
+Belgium,Brussels,50.85045,4.34878
+USA,Ann Arbor,42.27756,-83.74088
+USA,Atlanta,33.749,-84.38798
+USA,Austin,30.26715,-97.74306
+UK,Bristol,51.45523,-2.59665
+Canada,Ottawa,45.41117,-75.69812
+Hong Kong,Hong Kong,22.27832,114.17469
+Portugal,Lisbon,38.72509,-9.1498
+Israel,Tel Aviv,32.08088,34.78057
+Taiwan,Taipei,25.05306,121.52639
+Czech Republic,Prague,50.08804,14.42076
+USA,Stanford,37.42411,-122.16608
+USA,Boston,42.35843,-71.05977
+UK,Oxford,51.75222,-1.25596
+UK,Cambridge,52.2,0.11667
+Germany,Heidelberg,49.40768,8.69079
+Switzerland,Basel,47.55839,7.57327
+Netherlands,Delft,52.00667,4.35556
+Canada,Waterloo,43.4668,-80.51639
+Australia,Canberra,-35.28346,149.12807
+Sweden,Lund,55.70584,13.19321
+USA,San Diego,32.71571,-117.16472
+USA,Seattle,47.60621,-122.33207
+Canada,Edmonton,53.55014,-113.46871
+UK,Glasgow,55.86515,-4.25763
+India,Bangalore,12.97194,77.59369
+Denmark,Aalborg,57.048,9.9187
+Poland,Warsaw,52.22977,21.01178
+Ireland,Galway,53.27245,-9.05095
+South Korea,Daejeon,36.34913,127.38493
+Malaysia,Kuala Lumpur,3.1412,101.68653
+USA,Berkeley,37.87159,-122.27275
+UK,Manchester,53.48095,-2.23743
+Canada,Vancouver,49.24966,-123.11934
+Australia,Sydney,-33.86785,151.20732
+Germany,Berlin,52.52437,13.41053
+Spain,Barcelona,41.38879,2.15899
+Italy,Milan,45.46427,9.18951
+Netherlands,Rotterdam,51.9225,4.47917
+Finland,Helsinki,60.16952,24.93545
+Norway,Oslo,59.91273,10.74609
+Japan,Osaka,34.69379,135.50107
+Japan,Kyoto,35.02107,135.75385
+Japan,Nagoya,35.18147,136.90641
+Japan,Sendai,38.26667,140.86667
+Japan,Fukuoka,33.6,130.41667
+Japan,Sapporo,43.06667,141.35
+Japan,Tsukuba,36.08333,140.11667
+Japan,Kobe,34.6913,135.183
+Japan,Kanazawa,36.6,136.61667
+Japan,Hiroshima,34.4,132.45
+Australia,Adelaide,-34.92866,138.59863
+Australia,Perth,-31.95224,115.8614
+Australia,Gold Coast,-28.00029,153.43088
+Australia,Hobart,-42.87936,147.32941
+Australia,Newcastle,-32.92953,151.7801
+Australia,Wollongong,-34.424,150.89345
+Australia,Darwin,-12.46113,130.84185
+Australia,Townsville,-19.26639,146.80569
+Australia,Sunshine Coast,-26.65682,153.07955
+Australia,Armidale,-30.50123,151.66553
+Germany,Dresden,51.05089,13.73832
+Germany,Stuttgart,48.78232,9.17702
+Germany,Hamburg,53.55073,9.99302
+Germany,Aachen,50.77664,6.08342
+Germany,Karlsruhe,49.00937,8.40444
+Germany,Darmstadt,49.87167,8.65027
+Germany,Braunschweig,52.26594,10.52673
+Germany,Jena,50.92878,11.5899
+Germany,Hannover,52.37052,9.73322
+Germany,Freiburg,47.9959,7.85222
+USA,Philadelphia,39.95238,-75.16362
+USA,Chicago,41.85003,-87.65005
+USA,Baltimore,39.29038,-76.61219
+USA,Nashville,36.16589,-86.78444
+USA,Durham,35.99403,-78.89862
+USA,Madison,43.07305,-89.40123
+USA,Tempe,33.41477,-111.90931
+USA,Boulder,40.01499,-105.27055
+USA,Minneapolis,44.97997,-93.26384
+USA,Davis,38.54491,-121.74052
+UK,Leeds,53.79648,-1.54785
+UK,Warwick,52.28333,-1.58333
+UK,Sheffield,53.38297,-1.4659
+UK,Birmingham,52.48142,-1.89983
+UK,Southampton,50.90395,-1.40428
+UK,Nottingham,52.9536,-1.15047
+UK,Cardiff,51.48,-3.18
+UK,Belfast,54.59682,-5.92541
+UK,Newcastle,54.97328,-1.61396
+Canada,Hamilton,43.25011,-79.84963
+Canada,London ON,42.9849,-81.2453
+Canada,Halifax,44.64269,-63.57688
+Canada,Victoria,48.4359,-123.35155
+Canada,Quebec City,46.81228,-71.21454
+Canada,Winnipeg,49.8844,-97.14704
+Canada,Regina,50.45008,-104.6178
+Canada,St. John's,47.56494,-52.70931
+Canada,Saskatoon,52.13238,-106.66892
+Canada,Sherbrooke,45.40008,-71.89908
+USA,Pittsburgh,40.44062,-79.99589
+USA,Urbana-Champaign,40.1106,-88.2073
+Canada,Calgary,51.05011,-114.08529
+Brazil,Sao Paulo,-23.5475,-46.63611
+Turkey,Istanbul,41.01384,28.94966
+Russia,Moscow,55.75204,37.61781
+Mexico,Mexico City,19.42847,-99.12766
+Greece,Athens,37.98376,23.72784
+Thailand,Bangkok,13.75398,100.50144
+UAE,Dubai,25.07725,55.30927
+USA,New York,40.71427,-74.00597
+USA,Ithaca,42.44063,-76.49661
+China,Shenzhen,22.54554,114.0683
+South Africa,Cape Town,-33.92584,18.42322
+Egypt,Cairo,30.06263,31.24967
+Argentina,Buenos Aires,-34.61315,-58.37723
+Indonesia,Jakarta,-6.21462,106.84513
+Saudi Arabia,Riyadh,24.68773,46.72185
+Nigeria,Lagos,6.45407,3.39467
+Vietnam,Ho Chi Minh City,10.82302,106.62965
+Netherlands,Eindhoven,51.44083,5.47778
+Netherlands,Enschede,52.21833,6.89583
+Netherlands,Groningen,53.21917,6.56667
+Netherlands,Maastricht,50.84833,5.68889
+Netherlands,Nijmegen,51.8425,5.85278
+Netherlands,Tilburg,51.55551,5.0913
+Netherlands,Utrecht,52.09083,5.12222
+Netherlands,Leiden,52.15833,4.49306
+Netherlands,Wageningen,51.97,5.66667
+France,Toulouse,43.60426,1.44367
+France,Lyon,45.74906,4.84789
+France,Grenoble,45.17869,5.71479
+France,Nice,43.70313,7.26608
+France,Bordeaux,44.84124,-0.58046
+France,Lille,50.63391,3.05512
+France,Rennes,48.11109,-1.67431
+France,Strasbourg,48.58392,7.74553
+France,Montpellier,43.61093,3.87635
+Switzerland,Lausanne,46.516,6.63282
+Switzerland,Geneva,46.20222,6.14569
+Switzerland,Bern,46.94809,7.44744
+Switzerland,St. Gallen,47.42391,9.37477
+Switzerland,Lugano,46.01008,8.96004
+Switzerland,Fribourg,46.80237,7.15128
+Switzerland,Neuchatel,46.99179,6.931
+Switzerland,Lucerne,47.05048,8.30635
+Switzerland,Winterthur,47.50564,8.72413
+Denmark,Aarhus,56.15674,10.21076
+China,Shanghai,31.22222,121.45806
+China,Hangzhou,30.29365,120.16142
+China,Nanjing,32.06167,118.77778
+China,Guangzhou,23.11667,113.25
+China,Wuhan,30.58333,114.26667
+China,Xi'an,34.25833,108.92861
+China,Chengdu,30.66667,104.06667
+South Korea,Daegu,35.87028,128.59111
+South Korea,Gwangju,35.15472,126.91556
+South Korea,Ulsan,35.53722,129.31667
+South Korea,Pohang,36.02917,129.36481
+South Korea,Incheon,37.45646,126.70515
+South Korea,Suwon,37.29111,127.00889
+South Korea,Cheongju,36.63722,127.48972
+USA,New Haven,41.30815,-72.92816
+USA,Princeton,25.53844,-80.40894
+USA,Los Angeles,34.05223,-118.24368
+USA,Urbana,40.11059,-88.20727
+USA,Columbus,39.96118,-82.99879
+USA,West Lafayette,40.42587,-86.90807
+USA,Gainesville,29.65163,-82.32483
+USA,Raleigh,35.7721,-78.63861
+USA,College Station,30.62798,-96.33441
+USA,Corvallis,33.90224,-118.08173
+UK,Edinburgh,55.95206,-3.19648
+UK,Durham,54.77676,-1.57566
+UK,Liverpool,53.41058,-2.97794
+UK,Aberdeen,57.14369,-2.09814
+UK,Leicester,52.6386,-1.13169
+UK,Reading,51.45625,-0.97113
+UK,Sussex,50.867,-0.087
+UK,Essex,51.8774,0.947
+UK,Bath,51.3751,-2.36172
+UK,Surrey,51.2433,-0.5895
+UK,Exeter,50.7236,-3.52751
+UK,Kent,51.2975,1.069
+UK,Dundee,56.46913,-2.97489
+UK,Strathclyde,55.8621,-4.2425
+UK,Heriot-Watt,55.9091,-3.3194
+UK,Loughborough,52.76667,-1.2
+UK,Brunel,51.5329,-0.4723
+UK,Queen Mary,51.524,-0.0404
+UK,Royal Holloway,51.4259,-0.56
+UK,Lancaster,54.04649,-2.79988
+UK,Swansea,51.62079,-3.94323
+UK,Aston,52.5,-1.88333
+UK,Hull,53.7446,-0.33525
+UK,Keele,53.00382,-2.28741
+UK,Plymouth,50.37153,-4.14305
+UK,Portsmouth,50.79899,-1.09125
+UK,Ulster,54.5973,-5.9301
+UK,Northumbria,54.9747,-1.6073
+UK,Coventry,52.40656,-1.51217
+UK,Oxford Brookes,51.7554,-1.2227
+UK,De Montfort,52.6296,-1.1389
+UK,Westminster,51.4975,-0.1357
+UK,Greenwich,51.47785,-0.01176
+UK,Kingston,51.41259,-0.2974
+Canada,Montreal,45.50884,-73.58781
+Canada,London,42.98339,-81.23304
+Canada,Kingston,44.22976,-76.48098
+Canada,Windsor,42.30008,-83.01654
+Canada,Moncton,46.09454,-64.7965
+Canada,Trois-Rivieres,46.34515,-72.5477
+Canada,Thunder Bay,48.38202,-89.25018
+Canada,Sudbury,46.49,-80.99001
+Canada,Prince George,53.9166,-122.75301
+Australia,Brisbane,-27.46794,153.02809
+Australia,Toowoomba,-27.56056,151.95386
+Australia,Ballarat,-37.56622,143.84957
+Australia,Lismore,-28.81354,153.2773
+Germany,Frankfurt,50.11552,8.68417
+Germany,Cologne,50.93333,6.95
+Germany,Bonn,50.73438,7.09549
+USA,San Francisco,37.77493,-122.41942
+Ireland,Cork,51.89797,-8.47061
+Ireland,Limerick,52.66472,-8.62306
+Ireland,Maynooth,53.385,-6.59361
+USA,Denver,39.73915,-104.9847
+Ireland,Waterford,52.25833,-7.11194
+USA,Portland,45.52345,-122.67621
+Ireland,Sligo,54.26969,-8.46943
+Ireland,Athlone,53.42278,-7.93722
+Norway,Trondheim,63.43049,10.39506
+Finland,Espoo,60.2052,24.6522
+Norway,Bergen,60.39299,5.32415
+Finland,Tampere,61.49911,23.78712
+Denmark,Odense,55.39594,10.38831
+Norway,Tromsø,69.6489,18.95508
+Finland,Turku,60.45148,22.26869
+Norway,Stavanger,58.97005,5.73332
+Finland,Oulu,65.01236,25.46816
+Denmark,Roskilde,55.64152,12.08035
+Norway,Ås,59.66472,10.79465
+Finland,Vaasa,63.096,21.61577
+Denmark,Lyngby,55.77044,12.50378
+Norway,Bodø,67.28267,14.37513
+Finland,Jyväskylä,62.24147,25.72088
+Denmark,Kolding,55.4904,9.47216
+Norway,Gjøvik,60.79574,10.69155
+Finland,Lappeenranta,61.05871,28.18871
+Germany,Bremen,53.07582,8.80717
+Denmark,Esbjerg,55.47028,8.45187
+Norway,Kristiansand,58.14671,7.9956
+Finland,Kuopio,62.89238,27.67703
+Denmark,Slagelse,55.40276,11.35459
+Norway,Horten,59.41721,10.48343
+Finland,Joensuu,62.60118,29.76316
+Denmark,Herning,56.13615,8.97662
+New Zealand,Wellington,-41.28664,174.77557
+Sweden,Uppsala,59.85882,17.63889
+Portugal,Porto,41.1485,-8.61097
+New Zealand,Christchurch,-43.53333,172.63333
+Sweden,Gothenburg,57.70716,11.96679
+Portugal,Coimbra,40.20686,-8.41996
+New Zealand,Dunedin,-45.87416,170.50361
+Portugal,Braga,41.5514,-8.42311
+New Zealand,Hamilton,-37.78333,175.28333
+Sweden,Linköping,58.41086,15.62157
+Portugal,Aveiro,40.64575,-8.64643
+New Zealand,Palmerston North,-40.35636,175.61113
+Sweden,Umeå,63.82842,20.25972
+Portugal,Faro,37.01869,-7.92716
+Sweden,Karlstad,59.3793,13.50357
+Portugal,Vila Real,41.3001,-7.7432
+Sweden,Växjö,56.87767,14.80906
+Portugal,Funchal,32.66568,-16.92547
+Spain,Madrid,40.4165,-3.70256
+Italy,Rome,41.89193,12.51133
+Greece,Thessaloniki,40.64072,22.93493
+Austria,Graz,47.06733,15.44197
+Mexico,Monterrey,25.68435,-100.31721
+Spain,Valencia,39.47391,-0.37966
+Italy,Turin,45.07049,7.68682
+Greece,Patras,38.2462,21.73508
+Austria,Linz,48.30639,14.28611
+Mexico,Guadalajara,20.67738,-103.34749
+Spain,Seville,37.38283,-5.97317
+Italy,Bologna,44.49381,11.33875
+Greece,Heraklion,35.32787,25.14341
+Austria,Salzburg,47.79941,13.04399
+Mexico,Puebla,19.04778,-98.20723
+Spain,Bilbao,43.26271,-2.92528
+Italy,Florence,43.77925,11.24626
+Greece,Volos,39.36923,22.94769
+Austria,Innsbruck,47.26266,11.39454
+Mexico,Queretaro,20.58806,-100.38806
+Spain,Granada,37.18817,-3.60667
+Italy,Naples,40.85216,14.26811
+Greece,Ioannina,39.66341,20.85187
+Austria,Klagenfurt,46.62472,14.30528
+Mexico,Merida,20.967,-89.62318
+Spain,Zaragoza,41.65606,-0.87734
+Italy,Pisa,43.70853,10.4036
+Greece,Rhodes,36.43556,28.22199
+Austria,Leoben,47.3765,15.09144
+Mexico,Tijuana,32.5027,-117.00371
+Spain,Salamanca,40.42972,-3.67975
+Italy,Padua,45.40797,11.88586
+Greece,Chania,35.51124,24.02921
+Austria,Dornbirn,47.41427,9.74195
+Mexico,San Luis Potosi,22.15234,-100.97135
+Belgium,Leuven,50.87959,4.70093
+Hungary,Budapest,47.49835,19.04045
+Turkey,Ankara,39.91987,32.85427
+Belgium,Ghent,51.05,3.71667
+Hungary,Debrecen,47.53167,21.62444
+Russia,Saint Petersburg,59.93863,30.31413
+Turkey,Izmir,38.41273,27.13838
+Hungary,Szeged,46.253,20.14824
+Russia,Novosibirsk,55.02259,82.93175
+Turkey,Eskisehir,39.77667,30.52056
+Belgium,Antwerp,51.22047,4.40026
+Hungary,Pecs,46.07617,18.22814
+Russia,Kazan,55.78874,49.12214
+Turkey,Bursa,40.19559,29.06013
+Belgium,Louvain,50.87959,4.70093
+Hungary,Gyor,47.68333,17.63512
+Russia,Tomsk,56.50049,84.98216
+Turkey,Antalya,36.90812,30.69556
+Greece,Piraeus,37.94203,23.64619
+Belgium,Hasselt,50.93106,5.33781
+Hungary,Miskolc,48.10327,20.77806
+Russia,Yekaterinburg,56.85733,60.61529
+Turkey,Kayseri,38.73222,35.48528
+Greece,Xanthi,41.13488,24.888
+Belgium,Liege,50.63373,5.56749
+Hungary,Veszprem,47.09327,17.91149
+Russia,Samara,53.20767,50.13553
+Turkey,Konya,37.87135,32.48464
+Greece,Chios,38.36875,26.13718
+Belgium,Mons,50.45413,3.95229
+Hungary,Kecskemet,46.90618,19.69128
+Russia,Rostov-on-Don,47.21997,39.70769
+Brazil,Rio de Janeiro,-22.90642,-43.18223
+India,Mumbai,19.07283,72.88261
+Thailand,Chiang Mai,18.79038,98.98468
+UAE,Abu Dhabi,24.45118,54.39696
+Brazil,Campinas,-22.90556,-47.06083
+India,Delhi,28.65195,77.23149
+Thailand,Khon Kaen,16.44671,102.833
+Egypt,Alexandria,31.20176,29.91582
+UAE,Sharjah,25.3342,55.41221
+Brazil,Porto Alegre,-30.03283,-51.23019
+India,Chennai,13.08784,80.27847
+Thailand,Phuket,7.89059,98.3981
+Egypt,Giza,30.00944,31.20861
+UAE,Ajman,25.40177,55.47878
+Brazil,Recife,-8.05389,-34.88111
+India,Hyderabad,17.38405,78.45636
+Thailand,Hat Yai,7.00836,100.47668
+Egypt,Port Said,31.26531,32.3019
+UAE,Al Ain,24.19167,55.76056
+Brazil,Florianopolis,-27.59667,-48.54917
+India,Pune,18.51957,73.85535
+Thailand,Nakhon Ratchasima,14.97066,102.10196
+Egypt,Mansoura,31.03637,31.38069
+UAE,Ras Al Khaimah,25.78953,55.9432
+Brazil,Salvador,-12.97563,-38.49096
+India,Kanpur,26.46523,80.34975
+Thailand,Songkhla,7.19882,100.5951
+Egypt,Aswan,24.09082,32.89942
+UAE,Fujairah,25.11641,56.34141
+Iceland,Reykjavik,64.13548,-21.89541
+Colombia,Bogota,4.60971,-74.08175
+Romania,Bucharest,44.43225,26.10626
+Luxembourg,Luxembourg City,49.60982,6.13268
+Iceland,Akureyri,65.68353,-18.0878
+Colombia,Medellin,6.245,-75.57151
+Poland,Krakow,50.06143,19.93658
+Romania,Cluj-Napoca,46.76667,23.6
+Luxembourg,Esch-sur-Alzette,49.49583,5.98056
+Indonesia,Bandung,-6.92222,107.60694
+Colombia,Cali,3.43054,-76.5199
+Poland,Wroclaw,51.10286,17.03006
+Romania,Timisoara,45.75372,21.22571
+Luxembourg,Belval,49.5035,5.9475
+Indonesia,Yogyakarta,-7.80139,110.36472
+Iceland,Hafnarfjordur,64.0671,-21.93774
+Colombia,Barranquilla,10.96854,-74.78132
+Poland,Poznan,52.40692,16.92993
+Romania,Iasi,47.16667,27.6
+Luxembourg,Kirchberg,49.62389,6.14944
+Indonesia,Surabaya,-7.24917,112.75083
+Iceland,Kopavogur,64.11234,-21.91298
+Colombia,Bucaramanga,7.125,-73.11895
+Poland,Gdansk,54.35227,18.64912
+Romania,Brasov,45.64861,25.60613
+Luxembourg,Differdange,49.52417,5.89139
+Indonesia,Malang,-7.9797,112.6304
+Poland,Lodz,51.77058,19.47395
+Romania,Constanta,44.18073,28.63432
+Luxembourg,Walferdange,49.66321,6.13224
+Indonesia,Semarang,-6.99306,110.42083
+Iceland,Borgarnes,64.53834,-21.92064
+Colombia,Cartagena,10.39817,-75.49328
+Poland,Katowice,50.2597,19.02173
+Romania,Craiova,44.31667,23.8
+Luxembourg,Bertrange,49.61111,6.05
+Indonesia,Denpasar,-8.65,115.21667
+Tunisia,Tunis,36.81897,10.16579
+Cyprus,Nicosia,35.17284,33.35397
+Croatia,Zagreb,45.81444,15.97798
+Dominican Republic,Santo Domingo,18.47186,-69.89232
+Morocco,Rabat,34.01325,-6.83255
+Peru,Lima,-12.04318,-77.02824
+Tunisia,Sfax,34.74056,10.76028
+Cyprus,Limassol,34.68406,33.03794
+Croatia,Split,43.50891,16.43915
+Dominican Republic,Santiago,19.45036,-70.69085
+Morocco,Casablanca,33.58831,-7.61138
+Peru,Arequipa,-16.39899,-71.53747
+Argentina,Cordoba,-31.40648,-64.18853
+Tunisia,Sousse,35.82539,10.63699
+Cyprus,Larnaca,34.9221,33.62794
+Croatia,Rijeka,45.32673,14.44241
+Dominican Republic,La Romana,18.42332,-68.96635
+Morocco,Fez,34.03313,-5.00028
+Peru,Trujillo,-8.11599,-79.02998
+Argentina,Rosario,-32.94682,-60.63932
+Tunisia,Monastir,35.77799,10.82617
+Cyprus,Famagusta,35.12489,33.94135
+Croatia,Osijek,45.55066,18.6942
+Dominican Republic,San Pedro,18.4539,-69.3086
+Morocco,Marrakech,31.63416,-7.99994
+Peru,Cusco,-13.53188,-71.96701
+Argentina,La Plata,-34.92126,-57.95442
+Tunisia,Gabes,33.88146,10.0982
+Croatia,Zadar,44.11578,15.22514
+Cyprus,Paphos,34.77679,32.42451
+Dominican Republic,Puerto Plata,19.79344,-70.6884
+Morocco,Tangier,35.76727,-5.79975
+Peru,Piura,-5.18192,-80.65715
+Argentina,Mendoza,-32.88946,-68.84582
+Tunisia,Bizerte,37.27442,9.87391
+Cyprus,Girne,35.33634,33.31729
+Croatia,Dubrovnik,42.64125,18.10909
+Morocco,Oujda,34.68139,-1.90858
+Peru,Chiclayo,-6.77008,-79.85495
+Ecuador,Quito,-0.22985,-78.52495
+Lebanon,Beirut,33.89332,35.50157
+Bahrain,Manama,26.22787,50.58565
+Uruguay,Montevideo,-34.90328,-56.18816
+Bulgaria,Sofia,42.69751,23.32415
+Ghana,Accra,5.55602,-0.1969
+Algeria,Algiers,36.73225,3.08746
+Panama,Panama City,8.9936,-79.51973
+Ecuador,Guayaquil,-2.19616,-79.88621
+Lebanon,Byblos,34.12111,35.64806
+Bahrain,Riffa,26.13,50.555
+Uruguay,Salto,-31.38811,-57.95983
+Bulgaria,Plovdiv,42.15387,24.75001
+Ghana,Kumasi,6.68848,-1.62443
+Algeria,Oran,35.69906,-0.63588
+Panama,David,8.42729,-82.43085
+Ecuador,Cuenca,-2.8953,-78.9963
+Lebanon,Tripoli,34.43352,35.84415
+Bahrain,Isa Town,26.17361,50.54778
+Uruguay,Maldonado,-34.89791,-54.95021
+Bulgaria,Varna,43.21912,27.91024
+Ghana,Cape Coast,5.10535,-1.2466
+Algeria,Constantine,36.365,6.61472
+Panama,Santiago,8.1,-80.98333
+Ecuador,Loja,-3.99313,-79.20422
+Lebanon,Jounieh,33.98083,35.61778
+Bahrain,Sakhir,26.031,50.511
+Uruguay,Rivera,-30.90534,-55.55076
+Bulgaria,Burgas,42.50651,27.46886
+Ghana,Tamale,9.40079,-0.8393
+Algeria,Annaba,36.9,7.76667
+Panama,Chitré,7.96011,-80.42876
+Ecuador,Ambato,-1.24908,-78.61675
+Lebanon,Sidon,33.55751,35.37148
+Bahrain,Muharraq,26.25722,50.61194
+Uruguay,Paysandu,-32.3171,-58.08072
+Bulgaria,Ruse,43.84872,25.9534
+Ghana,Ho,6.60084,0.4713
+Algeria,Tlemcen,34.87833,-1.315
+Panama,La Chorrera,8.87763,-79.78007
+Bangladesh,Dhaka,23.7104,90.40744
+Kuwait,Kuwait City,29.367,47.97429
+Ukraine,Kyiv,50.45466,30.5238
+Slovenia,Ljubljana,46.05108,14.50513
+Serbia,Belgrade,44.80401,20.46513
+Iran,Tehran,35.69439,51.42151
+Uzbekistan,Tashkent,41.26465,69.21627
+El Salvador,San Salvador,13.68935,-89.18718
+Bangladesh,Chittagong,22.3384,91.83168
+Kuwait,Hawalli,29.33278,48.02861
+Ukraine,Lviv,49.83826,24.02324
+Slovenia,Maribor,46.55583,15.64593
+Serbia,Novi Sad,45.25167,19.83694
+Iran,Isfahan,32.65246,51.67462
+Uzbekistan,Samarkand,39.65456,66.96445
+El Salvador,Santa Ana,13.98827,-89.55685
+Bangladesh,Khulna,22.80979,89.56439
+Kuwait,Al Jahra,29.3375,47.65806
+Ukraine,Kharkiv,49.98177,36.25475
+Slovenia,Koper,45.5482,13.72963
+Serbia,Nis,43.32472,21.90333
+Iran,Mashhad,36.29807,59.60567
+Uzbekistan,Bukhara,39.77026,64.43069
+El Salvador,San Miguel,13.48261,-88.18211
+Bangladesh,Rajshahi,24.374,88.60114
+Kuwait,Salmiya,29.33389,48.07611
+Ukraine,Odesa,46.48572,30.74383
+Slovenia,Nova Gorica,45.95604,13.64837
+Serbia,Kragujevac,44.01667,20.91667
+Iran,Shiraz,29.61031,52.53113
+Uzbekistan,Namangan,40.9983,71.67257
+El Salvador,Sonsonate,13.71726,-89.72304
+Bangladesh,Sylhet,24.89904,91.87198
+Kuwait,Al Ahmadi,29.07694,48.08389
+Ukraine,Dnipro,48.46664,35.04066
+Slovenia,Celje,46.23092,15.26044
+Serbia,Subotica,46.1,19.66667
+Iran,Tabriz,38.08,46.2919
+Uzbekistan,Andijan,40.78338,72.35067
+El Salvador,Santa Tecla,13.67741,-89.28335
+Malaysia,Penang,5.41123,100.33543
+Saudi Arabia,Jeddah,21.49012,39.18624
+Malaysia,Johor Bahru,1.4655,103.7578
+Saudi Arabia,Dhahran,26.28864,50.11396
+Malaysia,Kuching,1.55,110.33333
+Saudi Arabia,Medina,24.46861,39.61417
+USA,MIT,35.50051,-119.27178
+France,Marseille,43.29695,5.38107
+Malaysia,Cyberjaya,2.92281,101.65718
+Saudi Arabia,Dammam,26.43442,50.10326
+Malaysia,Bangi,2.9,101.78333
+Saudi Arabia,Taif,21.27028,40.41583
+Malaysia,Melaka,2.196,102.2405
+Saudi Arabia,Tabuk,28.3998,36.57151
+Malaysia,Shah Alam,3.08507,101.53281
+Saudi Arabia,Makkah,21.42664,39.82563
+Malaysia,Nilai,2.8033,101.7972
+Saudi Arabia,Al-Ahsa,25.383,49.587

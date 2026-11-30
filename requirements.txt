@@ -16,3 +16,9 @@ scipy==1.18.1
 six==1.17.0
 sweetviz==2.3.3
 tqdm==4.70.1
+scikit-learn>=1.5.0
+joblib>=1.4.2
+openpyxl>=3.1.5
+dash>=3.0,<5
+plotly>=6.0,<7   # 7.x eliminó las trazas Mapbox (scatter_mapbox); usar scatter_map si se migra
+gunicorn>=22.0

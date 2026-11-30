@@ -1,2 +1,7 @@
 # Ignore the project virtual environment
 /venv/
+
+# Cache y archivos temporales
+__pycache__/
+*.pyc
+.~lock.*
