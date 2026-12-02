@@ -9,8 +9,9 @@ import pandas as pd
 from dash import Dash, Input, Output, State, dash_table, dcc, html
 
 from src import dashboard_figures as figs
+from src.clustering import K_SEGMENTS, cluster_profile
 from src.dashboard_data import (
-    CAT_COLS, NUM_COLS, aggregate_map, get_dataset, get_model, read_table,
+    CAT_COLS, NUM_COLS, aggregate_map, get_clusters, get_dataset, get_model, get_quality, read_table,
 )
 
 df_all = get_dataset()
@@ -18,6 +19,8 @@ countries = sorted(df_all["Country"].unique())
 levels = sorted(df_all["Level"].unique())
 programs = sorted(df_all["Program"].unique())
 cmin, cmax = int(df_all["Costo_Total"].min()), int(df_all["Costo_Total"].max())
+cluster_metrics, _, best_k = get_clusters()
+quality_checks, quality_details = get_quality()
 
 app = Dash(__name__, title="IES · Costos de educación internacional")
 server = app.server  # para gunicorn: gunicorn app:server
@@ -117,6 +120,77 @@ tab_data = dash_table.DataTable(
     style_header={"fontWeight": 600}, export_format="csv",
 )
 
+STATUS_STYLE = [
+    {"if": {"filter_query": '{Estado} = "OK"'}, "backgroundColor": "#e6f4ea", "color": "#1e6b34"},
+    {"if": {"filter_query": '{Estado} = "INFO"'}, "backgroundColor": "#e8f0fe", "color": "#1a4fa0"},
+    {"if": {"filter_query": '{Estado} = "ATENCIÓN"'}, "backgroundColor": "#fff4e0", "color": "#8a5200"},
+    {"if": {"filter_query": '{Estado} = "ERROR"'}, "backgroundColor": "#fde7e9", "color": "#a4262c"},
+]
+
+LIMITATIONS = [
+    "Representatividad: el dataset concentra cerca del 40 % de las filas en 5 países; los promedios "
+    "de países con pocas filas son poco fiables y los resultados no deben generalizarse.",
+    "Costo_Total es una variable derivada de matrícula, duración, arriendo, seguro y visa. Un modelo que "
+    "usa esos mismos insumos reproduce la fórmula: su R² (≈0,99 con Random Forest) no demuestra un patrón "
+    "descubierto. Un objetivo informativo sería, por ejemplo, predecir la matrícula sin usar el costo total.",
+    "Los valores atípicos se marcan pero no se eliminan. Hay atípicos de pregrado y de PhD; conviene "
+    "reportar los resultados con y sin ellos.",
+    "Las combinaciones repetidas de universidad-programa-nivel difieren en costos: se conservan, pero "
+    "conviene promediarlas antes de comparar universidades.",
+    "Los notebooks originales de Colab usaban otras definiciones (un 'Total_Cost' = matrícula + arriendo) y "
+    "agrupaban sin estandarizar. Aquí todo usa la misma fórmula y variables estandarizadas, por eso las "
+    "conclusiones de clustering pueden diferir de la presentación.",
+]
+
+tab_quality = html.Div([
+    html.Div([
+        html.H4("Revisiones sobre los datos crudos", style={"marginTop": 0}),
+        html.Div("Se ejecutan antes de imputar o transformar. Cada hallazgo indica la decisión tomada; "
+                 "nada se elimina en silencio.", style={"color": "#666", "marginBottom": "8px"}),
+        dash_table.DataTable(
+            data=quality_checks.to_dict("records"),
+            columns=[{"name": c, "id": c} for c in quality_checks.columns],
+            style_cell={"textAlign": "left", "whiteSpace": "normal", "height": "auto",
+                        "fontSize": "13px", "padding": "6px 8px"},
+            style_cell_conditional=[{"if": {"column_id": "Revisión"}, "width": "16%", "fontWeight": 600},
+                                    {"if": {"column_id": "Estado"}, "width": "8%"}],
+            style_data_conditional=STATUS_STYLE, style_header={"fontWeight": 600}),
+    ], style=CARD),
+    html.Div([
+        dcc.Graph(figure=figs.outlier_strip(df_all, quality_details["outlier_threshold"])),
+        html.Div([dcc.Graph(figure=figs.zero_tuition_bar(quality_details)),
+                  dcc.Graph(figure=figs.country_share_bar(quality_details))],
+                 style={"display": "grid", "gridTemplateColumns": "1fr 1fr", "gap": "12px"}),
+    ], style={"marginTop": "12px"}),
+    html.Div([html.H4("Limitaciones", style={"marginTop": 0}),
+              html.Ul([html.Li(t, style={"marginBottom": "6px"}) for t in LIMITATIONS])],
+             style={**CARD, "marginTop": "12px"}),
+])
+
+sil = cluster_metrics.set_index("Clusters")["Silhouette"]
+tab_segments = html.Div([
+    html.Div([
+        html.H4("Segmentación K-Means (variables estandarizadas)", style={"marginTop": 0}),
+        html.P(f"Variables: matrícula, arriendo, duración y costo total, estandarizadas. Entre k = 3, 5 y 7 "
+               f"la mayor silueta es k = {best_k} ({sil[best_k]:.2f}); el máximo de toda la curva es "
+               f"k = {int(sil.idxmax())} ({sil.max():.2f}). Una silueta por debajo de 0,5 indica una estructura "
+               f"de grupos débil a moderada: los segmentos describen perfiles de costo, no grupos naturales nítidos."),
+        dcc.Graph(figure=figs.cluster_metrics(cluster_metrics, K_SEGMENTS)),
+    ], style=CARD),
+    html.Div([
+        field("Segmentación a explorar (k)", dcc.RadioItems(
+            [{"label": f" k = {k}", "value": k} for k in K_SEGMENTS], best_k, id="s-k", inline=True)),
+    ], style={"margin": "12px 0 4px"}),
+    html.Div([dcc.Graph(id="s-scatter"), dcc.Graph(id="s-pca")],
+             style={"display": "grid", "gridTemplateColumns": "1fr 1fr", "gap": "12px"}),
+    html.Div([
+        html.Div([html.H4("Perfil de cada segmento", style={"marginTop": 0}),
+                  dash_table.DataTable(id="s-profile", style_cell={"fontSize": "13px", "padding": "4px 8px"},
+                                       style_header={"fontWeight": 600})], style={**CARD, "flex": 1}),
+        html.Div(dcc.Graph(id="s-levels"), style={**CARD, "flex": 1, "padding": 0}),
+    ], style={"display": "flex", "gap": "12px", "marginTop": "12px"}),
+])
+
 app.layout = html.Div([
     html.H2("Costos de educación internacional", style={"marginBottom": 0}),
     html.Div("Análisis exploratorio, segmentación y modelado predictivo · Dash + Plotly Mapbox",
@@ -129,7 +203,9 @@ app.layout = html.Div([
     dcc.Tabs([
         dcc.Tab(tab_map, label="Mapa", style={"padding": "8px"}, selected_style={"padding": "8px"}),
         dcc.Tab(tab_analysis, label="Análisis"),
+        dcc.Tab(tab_segments, label="Segmentación"),
         dcc.Tab(tab_models, label="Modelos y predicción"),
+        dcc.Tab(tab_quality, label="Calidad de datos"),
         dcc.Tab(tab_data, label="Datos"),
     ]),
 ], style={"maxWidth": "1400px", "margin": "0 auto", "padding": "16px",
@@ -207,6 +283,24 @@ def update_analysis(c, l, p, cost):
 def update_table(c, l, p, cost):
     d = filtered(c, l, p, cost).drop(columns=["lat", "lon"]).round(2)
     return d.to_dict("records"), [{"name": x, "id": x} for x in d.columns]
+
+
+@app.callback(
+    Output("s-scatter", "figure"), Output("s-pca", "figure"), Output("s-levels", "figure"),
+    Output("s-profile", "data"), Output("s-profile", "columns"),
+    Input("s-k", "value"), *FILTER_INPUTS)
+def update_segments(k, c, l, p, cost):
+    d = filtered(c, l, p, cost)
+    if d.empty:
+        e = figs._empty()
+        return e, e, e, [], []
+    prof = cluster_profile(d, d, k)
+    names = {"Cluster": "Segmento", "Programas": "Programas", "Matricula_Media": "Matrícula media",
+             "Arriendo_Medio": "Arriendo medio", "Duracion_Media": "Duración (años)",
+             "Costo_Total_Medio": "Costo total medio"}
+    return (figs.cluster_scatter(d, k), figs.cluster_pca(d, k, df_all.attrs.get("pca_variance", (None, None))),
+            figs.cluster_level_bars(d, k), prof.to_dict("records"),
+            [{"name": names[c_], "id": c_} for c_ in prof.columns])
 
 
 # ---- Predicción -----------------------------------------------------------

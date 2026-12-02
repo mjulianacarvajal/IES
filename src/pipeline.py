@@ -6,8 +6,12 @@ from src.preprocessing import (
     create_total_cost,
 )
 
+from src.data_quality import (
+    run_quality_checks,
+    write_quality_report,
+)
+
 from src.exploratory_analysis import (
-    data_quality,
     descriptive_statistics,
     generate_tables,
     generate_excel_report,
@@ -55,6 +59,22 @@ def run_pipeline():
     )
 
     # ------------------------------------------------
+    # 1b. CALIDAD DE DATOS (sobre los datos crudos)
+    # ------------------------------------------------
+
+    checks, details = run_quality_checks(df)
+
+    write_quality_report(checks, details)
+
+    logger.info(
+        "Calidad de datos: "
+        + ", ".join(
+            f"{k}={v}"
+            for k, v in checks["Estado"].value_counts().items()
+        )
+    )
+
+    # ------------------------------------------------
     # 2. VALIDACION
     # ------------------------------------------------
 
@@ -82,16 +102,6 @@ def run_pipeline():
 
     logger.info(
         "Costo_Total generado"
-    )
-
-    # ------------------------------------------------
-    # 5. CALIDAD
-    # ------------------------------------------------
-
-    data_quality(df)
-
-    logger.info(
-        "Reporte de calidad generado"
     )
 
     # ------------------------------------------------

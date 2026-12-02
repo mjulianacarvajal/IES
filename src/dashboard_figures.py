@@ -4,6 +4,7 @@ import os
 import numpy as np
 import plotly.express as px
 import plotly.graph_objects as go
+from plotly.subplots import make_subplots
 
 MAPBOX_TOKEN = os.getenv("MAPBOX_TOKEN", "")
 
@@ -132,3 +133,79 @@ def cluster_bars(clusters):
     clusters = clusters.assign(Clusters=clusters["Clusters"].astype(str))
     return px.bar(clusters, x="Clusters", y="Silhouette", text_auto=".3f",
                   template=TEMPLATE, title="Silhouette por número de clusters (K-Means)")
+
+
+# ---- Calidad de datos ------------------------------------------------------
+def outlier_strip(df, threshold):
+    d = df.assign(Clasificación=df["Atipico"].map({True: "Atípico", False: "Normal"}))
+    fig = px.strip(d, x="Level", y="Costo_Total", color="Clasificación", stripmode="overlay", template=TEMPLATE,
+                   color_discrete_map={"Normal": "#9aa5b1", "Atípico": "#d1495b"},
+                   hover_data=["University", "Country", "Program"],
+                   labels={"Costo_Total": "Costo total (USD)", "Level": "Nivel"},
+                   title="Valores atípicos del costo total (IQR × 1,5 sobre todo el conjunto)")
+    fig.add_hline(y=threshold, line_dash="dash", line_color="#d1495b",
+                  annotation_text=f"Límite {threshold:,.0f}", annotation_position="top left")
+    return fig
+
+
+def zero_tuition_bar(details):
+    d = details.get("zero_tuition_by_country")
+    if d is None or d.empty:
+        return _empty("No hay filas con matrícula 0")
+    return px.bar(d.sort_values("Programas"), x="Programas", y="Country", orientation="h",
+                  template=TEMPLATE, labels={"Country": ""},
+                  title="Programas con matrícula 0 por país (ceros válidos)")
+
+
+def country_share_bar(details):
+    d = details["country_share"].sort_values("Participación")
+    return px.bar(d, x="Participación", y="País", orientation="h", template=TEMPLATE,
+                  title="Concentración geográfica: 10 países con más filas").update_xaxes(tickformat=".0%")
+
+
+# ---- Segmentación ----------------------------------------------------------
+def cluster_metrics(metrics, segment_ks):
+    fig = make_subplots(rows=1, cols=2, subplot_titles=("Inercia (codo)", "Coeficiente de silueta"))
+    for col, name, color in ((1, "Inertia", "#3d5a80"), (2, "Silhouette", "#2a9d8f")):
+        fig.add_trace(go.Scatter(x=metrics["Clusters"], y=metrics[name], mode="lines+markers",
+                                 line=dict(color=color), showlegend=False), row=1, col=col)
+        sel = metrics[metrics["Clusters"].isin(segment_ks)]
+        fig.add_trace(go.Scatter(x=sel["Clusters"], y=sel[name], mode="markers",
+                                 marker=dict(size=12, color="#e9724c", symbol="diamond"),
+                                 name="k comparados (3, 5, 7)", showlegend=(col == 1)), row=1, col=col)
+    fig.update_xaxes(title_text="Número de clusters (k)", dtick=1)
+    fig.update_layout(template=TEMPLATE, height=360, margin=dict(t=50, b=40))
+    return fig
+
+
+def _cat(df, k):
+    return df.assign(Segmento=df[f"Cluster_k{k}"].astype(str))
+
+
+def cluster_scatter(df, k):
+    if df.empty:
+        return _empty()
+    return px.scatter(_cat(df, k).sort_values("Segmento"), x="Tuition_USD", y="Costo_Total", color="Segmento",
+                      hover_data=["University", "Country", "Program", "Level"], opacity=0.75,
+                      template=TEMPLATE,
+                      labels={"Tuition_USD": "Matrícula anual (USD)", "Costo_Total": "Costo total (USD)"},
+                      title=f"Segmentos (k={k}) en matrícula vs. costo total")
+
+
+def cluster_pca(df, k, var=(None, None)):
+    if df.empty:
+        return _empty()
+    lab = lambda i: f"PC{i + 1}" + (f" ({var[i]:.0%})" if var[i] else "")
+    return px.scatter(_cat(df, k).sort_values("Segmento"), x="PC1", y="PC2", color="Segmento",
+                      hover_data=["University", "Country", "Program"], opacity=0.75, template=TEMPLATE,
+                      labels={"PC1": lab(0), "PC2": lab(1)},
+                      title=f"Proyección PCA de las 4 variables estandarizadas (k={k})")
+
+
+def cluster_level_bars(df, k):
+    if df.empty:
+        return _empty()
+    d = _cat(df, k).groupby(["Segmento", "Level"]).size().reset_index(name="Programas")
+    return px.bar(d, x="Segmento", y="Programas", color="Level", barmode="stack", template=TEMPLATE,
+                  title=f"Composición por nivel de cada segmento (k={k})").update_layout(
+        legend=dict(orientation="h", y=-0.2, title_text=""))

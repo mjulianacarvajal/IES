@@ -1,0 +1,908 @@
+Country,City,University,Program,Level,Cluster_k3,Cluster_k5,Cluster_k7
+USA,Cambridge,Harvard University,Computer Science,Master,0,4,5
+UK,London,Imperial College London,Data Science,Master,0,4,5
+Canada,Toronto,University of Toronto,Business Analytics,Master,0,4,5
+Australia,Melbourne,University of Melbourne,Engineering,Master,0,4,5
+Germany,Munich,Technical University of Munich,Mechanical Engineering,Master,1,3,4
+Japan,Tokyo,University of Tokyo,Information Science,Master,1,3,4
+Netherlands,Amsterdam,University of Amsterdam,Artificial Intelligence,Master,1,4,4
+Singapore,Singapore,National University of Singapore,Finance,Master,0,4,5
+France,Paris,Sorbonne University,International Relations,Master,1,3,4
+Switzerland,Zurich,ETH Zurich,Physics,Master,1,4,4
+Sweden,Stockholm,KTH Royal Institute,Sustainable Technology,Master,1,3,4
+Denmark,Copenhagen,University of Copenhagen,Bioinformatics,Master,1,3,4
+China,Beijing,Tsinghua University,Computer Engineering,Master,1,3,4
+South Korea,Seoul,Seoul National University,Digital Media,Master,1,3,4
+Ireland,Dublin,Trinity College Dublin,Data Analytics,Master,1,4,3
+South Korea,Busan,Pusan National University,Business,Bachelor,2,0,2
+New Zealand,Auckland,University of Auckland,Marine Biology,Bachelor,0,2,3
+Austria,Vienna,University of Vienna,Social Sciences,Bachelor,2,0,4
+Belgium,Brussels,KU Leuven,Biomedical Sciences,Bachelor,2,0,4
+USA,Ann Arbor,University of Michigan,Aerospace Engineering,Bachelor,0,1,6
+USA,Atlanta,Georgia Tech,Industrial Engineering,Bachelor,0,1,6
+USA,Austin,UT Austin,Chemical Engineering,Bachelor,0,1,1
+UK,Bristol,University of Bristol,Mathematics,Bachelor,0,2,3
+Canada,Ottawa,University of Ottawa,Political Science,Bachelor,0,2,1
+Hong Kong,Hong Kong,HKUST,Finance,Bachelor,0,2,1
+Portugal,Lisbon,University of Lisbon,Architecture,Bachelor,2,0,2
+Israel,Tel Aviv,Tel Aviv University,Computer Science,Bachelor,1,0,4
+Taiwan,Taipei,National Taiwan University,Electronics Engineering,Bachelor,2,0,2
+Czech Republic,Prague,Charles University,Medicine,Bachelor,2,0,2
+USA,Stanford,Stanford University,Computer Science,PhD,0,1,6
+USA,Boston,MIT,Electrical Engineering,PhD,0,1,6
+UK,Oxford,University of Oxford,Biomedical Sciences,PhD,0,2,1
+UK,Cambridge,University of Cambridge,Physics,PhD,0,2,1
+Germany,Heidelberg,Heidelberg University,Molecular Biology,PhD,2,0,4
+Switzerland,Basel,ETH Basel,Pharmaceutical Sciences,PhD,2,2,1
+Netherlands,Delft,TU Delft,Robotics,PhD,2,0,2
+Singapore,Singapore,NTU Singapore,Data Science,PhD,0,2,1
+Canada,Waterloo,University of Waterloo,Quantum Computing,PhD,0,2,1
+Australia,Canberra,Australian National University,Climate Science,PhD,0,2,1
+Sweden,Lund,Lund University,Neuroscience,PhD,2,0,2
+USA,San Diego,UC San Diego,Computer Science,Bachelor,0,1,6
+USA,Seattle,University of Washington,Computer Science,Master,0,4,5
+Canada,Edmonton,University of Alberta,Computer Science,PhD,0,2,1
+UK,Glasgow,University of Glasgow,Computer Science,Master,1,4,3
+India,Bangalore,Indian Institute of Science,Computer Science,Master,1,3,0
+Denmark,Aalborg,Aalborg University,Computer Science,Bachelor,2,0,4
+Poland,Warsaw,University of Warsaw,Computer Science,Master,1,3,0
+Ireland,Galway,NUI Galway,Computer Science,Bachelor,0,2,1
+South Korea,Daejeon,KAIST,Computer Science,PhD,2,0,2
+Malaysia,Kuala Lumpur,University of Malaya,Computer Science,Bachelor,2,0,2
+USA,Berkeley,UC Berkeley,Computer Science,Bachelor,0,1,6
+UK,Manchester,University of Manchester,Economics,Bachelor,0,2,3
+Canada,Vancouver,University of British Columbia,Psychology,Bachelor,0,2,1
+Australia,Sydney,University of Sydney,Business,Bachelor,0,2,5
+Germany,Berlin,Free University of Berlin,International Business,Bachelor,2,0,4
+Spain,Barcelona,University of Barcelona,Architecture,Bachelor,2,0,2
+Italy,Milan,Politecnico di Milano,Design,Bachelor,2,0,4
+Netherlands,Rotterdam,Erasmus University,Economics,Bachelor,1,2,4
+Finland,Helsinki,University of Helsinki,Computer Science,Bachelor,2,0,4
+Norway,Oslo,University of Oslo,Environmental Science,Bachelor,1,3,4
+Japan,Osaka,Osaka University,Engineering,Bachelor,2,0,2
+Japan,Kyoto,Kyoto University,Computer Science,Master,1,3,4
+Japan,Nagoya,Nagoya University,Information Science,Bachelor,2,0,2
+Japan,Sendai,Tohoku University,Software Engineering,Master,1,3,0
+Japan,Fukuoka,Kyushu University,Computer Engineering,Bachelor,2,0,2
+Japan,Sapporo,Hokkaido University,Data Science,Master,1,3,0
+Japan,Tokyo,Tokyo Institute of Technology,Artificial Intelligence,PhD,2,0,4
+Japan,Tsukuba,University of Tsukuba,Information Systems,Bachelor,2,0,2
+Japan,Kobe,Kobe University,Computer Science,Master,1,3,0
+Japan,Kanazawa,Kanazawa University,Software Engineering,Bachelor,2,0,2
+Japan,Hiroshima,Hiroshima University,Information Technology,Master,1,3,0
+Australia,Adelaide,University of Adelaide,Computer Science,Bachelor,0,2,3
+Australia,Perth,University of Western Australia,Software Engineering,Master,0,4,3
+Australia,Gold Coast,Griffith University,Information Technology,Bachelor,0,2,3
+Australia,Hobart,University of Tasmania,Data Science,Master,1,4,3
+Australia,Newcastle,University of Newcastle,Computer Engineering,Bachelor,0,2,1
+Australia,Wollongong,University of Wollongong,Artificial Intelligence,Master,1,4,3
+Australia,Darwin,Charles Darwin University,Information Systems,Bachelor,0,2,3
+Australia,Townsville,James Cook University,Data Analytics,Master,1,4,3
+Australia,Sunshine Coast,USC,Software Development,Bachelor,0,2,3
+Australia,Armidale,University of New England,Computing Science,Master,1,4,3
+Germany,Dresden,TU Dresden,Computer Science,Master,1,3,0
+Germany,Stuttgart,University of Stuttgart,Software Engineering,Bachelor,2,0,4
+Germany,Hamburg,TU Hamburg,Data Engineering,Master,1,3,4
+Germany,Aachen,RWTH Aachen,Computer Engineering,Bachelor,2,0,2
+Germany,Karlsruhe,KIT,Artificial Intelligence,Master,1,3,0
+Germany,Darmstadt,TU Darmstadt,Information Systems,Bachelor,2,0,2
+Germany,Braunschweig,TU Braunschweig,Software Systems,Master,1,3,0
+Germany,Jena,University of Jena,Data Science,Bachelor,2,0,2
+Germany,Hannover,Leibniz University,Digital Engineering,Master,1,3,0
+Germany,Freiburg,University of Freiburg,Robotics & AI,Master,1,3,0
+USA,Philadelphia,University of Pennsylvania,Computer Science,Master,0,4,5
+USA,Chicago,University of Chicago,Data Analytics,Master,0,4,5
+USA,Baltimore,Johns Hopkins,Artificial Intelligence,PhD,0,1,6
+USA,Nashville,Vanderbilt University,Computer Engineering,Bachelor,0,1,6
+USA,Durham,Duke University,Software Engineering,Master,0,4,5
+USA,Madison,University of Wisconsin,Computer Science,PhD,0,1,6
+USA,Tempe,Arizona State University,Information Technology,Bachelor,0,2,1
+USA,Boulder,University of Colorado,Data Science,Master,0,4,5
+USA,Minneapolis,University of Minnesota,Computer Science,Bachelor,0,1,1
+USA,Davis,UC Davis,Computer Engineering,Master,0,4,5
+UK,London,University College London,Computer Science,Master,0,4,5
+UK,Leeds,University of Leeds,Software Engineering,Bachelor,0,2,3
+UK,Warwick,University of Warwick,Data Science,Master,1,4,3
+UK,Sheffield,University of Sheffield,Artificial Intelligence,PhD,0,2,3
+UK,Birmingham,University of Birmingham,Computer Engineering,Bachelor,0,2,3
+UK,Southampton,University of Southampton,Cybersecurity,Master,1,4,3
+UK,Nottingham,University of Nottingham,Computer Science,Bachelor,0,2,3
+UK,Cardiff,Cardiff University,Software Development,Master,1,4,3
+UK,Belfast,Queen's University Belfast,Computing Systems,Bachelor,0,2,3
+UK,Newcastle,Newcastle University,Data Analytics,Master,1,4,3
+Canada,Hamilton,McMaster University,Software Engineering,Bachelor,0,2,1
+Canada,London ON,Western University,Computer Science,Master,1,4,3
+Canada,Halifax,Dalhousie University,Data Science,Master,1,4,3
+Canada,Victoria,University of Victoria,Computer Engineering,Bachelor,0,2,1
+Canada,Quebec City,Laval University,Artificial Intelligence,Master,1,3,3
+Canada,Winnipeg,University of Manitoba,Computer Science,Bachelor,0,2,1
+Canada,Regina,University of Regina,Software Systems,Bachelor,0,2,1
+Canada,St. John's,Memorial University,Computer Science,Master,1,3,3
+Canada,Saskatoon,University of Saskatchewan,Data Analytics,Master,1,4,3
+Canada,Sherbrooke,Université de Sherbrooke,Computer Engineering,PhD,2,2,1
+USA,Pittsburgh,Carnegie Mellon,Computer Science,Master,0,4,5
+USA,Urbana-Champaign,UIUC,Computer Science,PhD,0,1,6
+Canada,Calgary,University of Calgary,Software Engineering,Bachelor,0,2,1
+Brazil,Sao Paulo,University of Sao Paulo,Computer Science,Master,1,3,0
+Turkey,Istanbul,Bogazici University,Computer Engineering,Bachelor,2,0,2
+Russia,Moscow,Moscow State University,Applied Mathematics,Master,1,3,0
+Mexico,Mexico City,UNAM,Computer Engineering,Bachelor,2,0,2
+Greece,Athens,National Technical University,Software Engineering,Master,1,3,0
+Thailand,Bangkok,Chulalongkorn University,Computer Science,Bachelor,2,0,2
+UAE,Dubai,American University in Dubai,Computer Science,Bachelor,0,2,1
+USA,New York,Columbia University,Data Science,Master,0,4,5
+USA,Ithaca,Cornell University,Computer Science,PhD,0,1,6
+China,Shenzhen,SUSTech,Artificial Intelligence,Master,1,3,0
+South Africa,Cape Town,University of Cape Town,Computer Science,Bachelor,2,0,2
+Egypt,Cairo,American University in Cairo,Computer Engineering,Bachelor,2,0,2
+Argentina,Buenos Aires,University of Buenos Aires,Software Engineering,Bachelor,2,0,2
+Indonesia,Jakarta,University of Indonesia,Information Systems,Bachelor,2,0,2
+Saudi Arabia,Riyadh,King Saud University,Computer Science,Master,1,3,0
+Nigeria,Lagos,University of Lagos,Computer Engineering,Bachelor,2,0,2
+Vietnam,Ho Chi Minh City,HCMUT,Software Engineering,Bachelor,2,0,2
+Netherlands,Eindhoven,TU Eindhoven,Computer Science,Master,1,3,4
+Netherlands,Enschede,University of Twente,Artificial Intelligence,Bachelor,2,0,2
+Netherlands,Groningen,University of Groningen,Computing Science,Master,1,3,0
+Netherlands,Maastricht,Maastricht University,Data Science,Bachelor,2,0,2
+Netherlands,Nijmegen,Radboud University,Software Science,Master,1,3,0
+Netherlands,Tilburg,Tilburg University,Information Systems,Bachelor,2,0,2
+Netherlands,Utrecht,Utrecht University,Game Technology,Master,1,3,4
+Netherlands,Leiden,Leiden University,Computer Engineering,Bachelor,2,0,4
+Netherlands,Wageningen,Wageningen University,Bioinformatics,Master,1,3,0
+Netherlands,Amsterdam,VU Amsterdam,Business Analytics,Master,1,3,4
+Singapore,Singapore,Nanyang Technological University,Computer Science,Bachelor,0,2,1
+Singapore,Singapore,Singapore Management University,Information Systems,Bachelor,0,2,1
+Singapore,Singapore,SUTD,Computer Science & Design,Bachelor,0,2,1
+Singapore,Singapore,SIT,Software Engineering,Bachelor,0,2,1
+Singapore,Singapore,NUS,Artificial Intelligence,Master,0,4,5
+Singapore,Singapore,NTU,Data Science & AI,Master,0,4,3
+Singapore,Singapore,SUTD,Technology & Innovation,Master,0,4,3
+Singapore,Singapore,SMU,Computing & Innovation,Master,0,4,3
+Singapore,Singapore,NUS,Computer Engineering,PhD,0,2,1
+Singapore,Singapore,NTU,Digital Systems & AI,PhD,0,2,1
+France,Paris,École Polytechnique,Computer Science,Master,1,4,4
+France,Toulouse,INSA Toulouse,Software Engineering,Bachelor,2,0,2
+France,Lyon,École Normale Supérieure Lyon,Data Science,Master,1,3,4
+France,Grenoble,Grenoble INP,Artificial Intelligence,Master,1,3,0
+France,Nice,Université Nice Sophia Antipolis,Computer Engineering,Bachelor,2,0,4
+France,Bordeaux,University of Bordeaux,Information Systems,Master,1,3,4
+France,Lille,Université de Lille,Software Development,Bachelor,2,0,2
+France,Rennes,INSA Rennes,Cybersecurity,Master,1,3,0
+France,Strasbourg,University of Strasbourg,Digital Systems,Bachelor,2,0,2
+France,Montpellier,University of Montpellier,Data Engineering,Master,1,3,0
+Switzerland,Lausanne,EPFL,Computer Science,Master,1,3,4
+Switzerland,Geneva,University of Geneva,Data Science,Bachelor,1,2,4
+Switzerland,Bern,University of Bern,Software Engineering,Master,1,3,4
+Switzerland,St. Gallen,University of St. Gallen,Business Informatics,Bachelor,1,3,4
+Switzerland,Lugano,USI,Artificial Intelligence,Master,1,3,4
+Switzerland,Fribourg,University of Fribourg,Computer Engineering,Bachelor,1,3,4
+Switzerland,Neuchatel,University of Neuchatel,Information Systems,Master,1,3,4
+Switzerland,Basel,University of Basel,Computational Science,Master,1,3,4
+Switzerland,Lucerne,University of Lucerne,Digital Innovation,Bachelor,1,3,4
+Switzerland,Winterthur,ZHAW,Data Engineering,Master,1,3,4
+Denmark,Copenhagen,University of Copenhagen,Computer Science,Master,1,3,4
+Denmark,Aarhus,Aarhus University,Data Science,Master,1,3,4
+Denmark,Aalborg,Aalborg University,Software Engineering,Master,1,3,4
+China,Beijing,Tsinghua University,Computer Science,Master,2,0,2
+China,Beijing,Peking University,Data Science,Master,2,0,2
+China,Shanghai,Fudan University,Software Engineering,Master,1,3,0
+China,Shanghai,Shanghai Jiao Tong University,Artificial Intelligence,Master,1,3,0
+China,Hangzhou,Zhejiang University,Computer Engineering,Master,2,0,2
+China,Nanjing,Nanjing University,Information Technology,Master,2,0,2
+China,Guangzhou,Sun Yat-sen University,Computer Science,Master,2,0,2
+China,Wuhan,Wuhan University,Software Engineering,Master,2,0,2
+China,Xi'an,Xi'an Jiaotong University,Data Science,Master,2,0,2
+China,Chengdu,Sichuan University,Computer Engineering,Master,2,0,2
+South Korea,Seoul,Seoul National University,Computer Science,Master,1,3,4
+South Korea,Seoul,Korea University,Artificial Intelligence,Master,1,3,4
+South Korea,Seoul,Yonsei University,Data Science,Master,1,3,4
+South Korea,Seoul,Hanyang University,Software Engineering,Master,1,3,4
+South Korea,Seoul,Sungkyunkwan University,Computer Engineering,Master,1,3,4
+South Korea,Daejeon,KAIST,Robotics Engineering,Master,1,3,0
+South Korea,Daejeon,Chungnam National University,Information Systems,Master,1,3,0
+South Korea,Busan,Pusan National University,Computer Science,Master,1,3,0
+South Korea,Busan,Dong-A University,Software Engineering,Master,1,3,0
+South Korea,Daegu,Kyungpook National University,Data Analytics,Master,1,3,0
+South Korea,Daegu,Yeungnam University,Computer Engineering,Master,1,3,0
+South Korea,Gwangju,Chonnam National University,Information Technology,Master,1,3,0
+South Korea,Gwangju,Chosun University,Computer Science,Master,1,3,0
+South Korea,Ulsan,Ulsan National Institute of Science and Technology,AI Engineering,Master,1,3,0
+South Korea,Ulsan,University of Ulsan,Software Systems,Master,1,3,0
+South Korea,Pohang,POSTECH,Computer Engineering,Master,1,3,0
+South Korea,Incheon,Incheon National University,Data Science,Master,1,3,0
+South Korea,Suwon,Sungkyunkwan University (Suwon),Computer Systems,Master,1,3,0
+South Korea,Daejeon,Hanbat National University,Information Security,Master,1,3,0
+South Korea,Cheongju,Chungbuk National University,Computer Networks,Master,1,3,0
+USA,Stanford,Stanford University,Computer Science,Bachelor,0,1,6
+USA,Cambridge,MIT,Computer Science,Bachelor,0,1,6
+USA,New Haven,Yale University,Computer Science,Bachelor,0,1,6
+USA,Princeton,Princeton University,Computer Science,Bachelor,0,1,6
+USA,Philadelphia,University of Pennsylvania,Computer Science,Bachelor,0,1,6
+USA,Los Angeles,UCLA,Computer Science,Bachelor,0,1,6
+USA,Berkeley,UC Berkeley,Computer Science,Bachelor,0,1,6
+USA,Ann Arbor,University of Michigan,Computer Science,Bachelor,0,1,6
+USA,Austin,University of Texas Austin,Computer Science,Bachelor,0,1,6
+USA,Seattle,University of Washington,Computer Science,Bachelor,0,1,6
+USA,Madison,University of Wisconsin-Madison,Computer Science,Bachelor,0,2,1
+USA,Urbana,University of Illinois Urbana-Champaign,Computer Science,Bachelor,0,2,1
+USA,Atlanta,Georgia Tech,Computer Science,Bachelor,0,2,1
+USA,Columbus,Ohio State University,Computer Science,Bachelor,0,2,1
+USA,West Lafayette,Purdue University,Computer Science,Bachelor,0,2,1
+USA,Gainesville,University of Florida,Computer Science,Bachelor,0,2,1
+USA,Tempe,Arizona State University,Computer Science,Bachelor,0,2,1
+USA,Raleigh,NC State University,Computer Science,Bachelor,0,2,1
+USA,College Station,Texas A&M University,Computer Science,Bachelor,0,2,1
+USA,Corvallis,Oregon State University,Computer Science,Bachelor,0,2,1
+UK,Cambridge,University of Cambridge,Computer Science,Bachelor,0,2,5
+UK,Oxford,University of Oxford,Computer Science,Bachelor,0,2,5
+UK,London,Imperial College London,Computer Science,Bachelor,0,2,5
+UK,London,University College London,Computer Science,Bachelor,0,2,5
+UK,London,King's College London,Computer Science,Bachelor,0,2,5
+UK,Edinburgh,University of Edinburgh,Computer Science,Bachelor,0,2,1
+UK,Manchester,University of Manchester,Computer Science,Bachelor,0,2,1
+UK,Bristol,University of Bristol,Computer Science,Bachelor,0,2,1
+UK,Warwick,University of Warwick,Computer Science,Bachelor,0,2,3
+UK,Glasgow,University of Glasgow,Computer Science,Bachelor,0,2,1
+UK,Birmingham,University of Birmingham,Computer Science,Bachelor,0,2,3
+UK,Leeds,University of Leeds,Computer Science,Bachelor,0,2,3
+UK,Sheffield,University of Sheffield,Computer Science,Bachelor,0,2,3
+UK,Nottingham,University of Nottingham,Computer Science,Bachelor,0,2,3
+UK,Southampton,University of Southampton,Computer Science,Bachelor,0,2,3
+UK,Durham,Durham University,Computer Science,Bachelor,0,2,3
+UK,Liverpool,University of Liverpool,Computer Science,Bachelor,0,2,3
+UK,Cardiff,Cardiff University,Computer Science,Bachelor,0,2,3
+UK,Newcastle,Newcastle University,Computer Science,Bachelor,0,2,3
+UK,Aberdeen,University of Aberdeen,Computer Science,Bachelor,0,2,1
+UK,Leicester,University of Leicester,Computer Science,Bachelor,0,2,3
+UK,Reading,University of Reading,Computer Science,Bachelor,0,2,3
+UK,Sussex,University of Sussex,Computer Science,Bachelor,0,2,3
+UK,Essex,University of Essex,Computer Science,Bachelor,0,2,3
+UK,Bath,University of Bath,Computer Science,Bachelor,0,2,3
+UK,Surrey,University of Surrey,Computer Science,Bachelor,0,2,3
+UK,Exeter,University of Exeter,Computer Science,Bachelor,0,2,3
+UK,Kent,University of Kent,Computer Science,Bachelor,0,2,3
+UK,Dundee,University of Dundee,Computer Science,Bachelor,0,2,1
+UK,Strathclyde,University of Strathclyde,Computer Science,Bachelor,0,2,1
+UK,Heriot-Watt,Heriot-Watt University,Computer Science,Bachelor,0,2,1
+UK,Loughborough,Loughborough University,Computer Science,Bachelor,0,2,3
+UK,Brunel,Brunel University London,Computer Science,Bachelor,0,2,5
+UK,Queen Mary,Queen Mary University of London,Computer Science,Bachelor,0,2,5
+UK,Royal Holloway,Royal Holloway University,Computer Science,Bachelor,0,2,3
+UK,Lancaster,Lancaster University,Computer Science,Bachelor,0,2,3
+UK,Swansea,Swansea University,Computer Science,Bachelor,0,2,3
+UK,Aston,Aston University,Computer Science,Bachelor,0,2,3
+UK,Hull,University of Hull,Computer Science,Bachelor,2,2,3
+UK,Keele,Keele University,Computer Science,Bachelor,2,2,3
+UK,Plymouth,University of Plymouth,Computer Science,Bachelor,2,2,3
+UK,Portsmouth,University of Portsmouth,Computer Science,Bachelor,2,2,3
+UK,Ulster,Ulster University,Computer Science,Bachelor,2,0,3
+UK,Northumbria,Northumbria University,Computer Science,Bachelor,2,2,3
+UK,Coventry,Coventry University,Computer Science,Bachelor,2,2,3
+UK,Oxford Brookes,Oxford Brookes University,Computer Science,Bachelor,0,2,3
+UK,De Montfort,De Montfort University,Computer Science,Bachelor,2,2,3
+UK,Westminster,University of Westminster,Computer Science,Bachelor,0,2,3
+UK,Greenwich,University of Greenwich,Computer Science,Bachelor,0,2,3
+UK,Kingston,Kingston University,Computer Science,Bachelor,0,2,3
+Canada,Toronto,University of Toronto,Computer Science,Bachelor,0,1,6
+Canada,Toronto,University of Toronto,Computer Science,Master,0,4,5
+Canada,Vancouver,University of British Columbia,Computer Science,Bachelor,0,1,6
+Canada,Vancouver,University of British Columbia,Computer Science,Master,0,4,5
+Canada,Montreal,McGill University,Computer Science,Bachelor,0,1,1
+Canada,Montreal,McGill University,Computer Science,Master,0,4,3
+Canada,Waterloo,University of Waterloo,Computer Science,Bachelor,0,2,1
+Canada,Waterloo,University of Waterloo,Computer Science,Master,1,4,3
+Canada,Montreal,University of Montreal,Computer Science,Bachelor,0,2,1
+Canada,Montreal,University of Montreal,Computer Science,Master,1,4,3
+Canada,Edmonton,University of Alberta,Computer Science,Bachelor,0,2,1
+Canada,Edmonton,University of Alberta,Computer Science,Master,1,4,3
+Canada,Ottawa,University of Ottawa,Computer Science,Bachelor,0,2,1
+Canada,Ottawa,University of Ottawa,Computer Science,Master,1,4,3
+Canada,Calgary,University of Calgary,Computer Science,Bachelor,0,2,1
+Canada,Calgary,University of Calgary,Computer Science,Master,1,4,3
+Canada,Hamilton,McMaster University,Computer Science,Bachelor,0,2,1
+Canada,Hamilton,McMaster University,Computer Science,Master,1,4,3
+Canada,London,Western University,Computer Science,Bachelor,0,2,1
+Canada,London,Western University,Computer Science,Master,1,4,3
+Canada,Kingston,Queen's University,Computer Science,Bachelor,0,2,1
+Canada,Kingston,Queen's University,Computer Science,Master,1,4,3
+Canada,Victoria,University of Victoria,Computer Science,Bachelor,0,2,1
+Canada,Victoria,University of Victoria,Computer Science,Master,1,4,3
+Canada,Halifax,Dalhousie University,Computer Science,Bachelor,0,2,1
+Canada,Halifax,Dalhousie University,Computer Science,Master,1,4,3
+Canada,Winnipeg,University of Manitoba,Computer Science,Bachelor,0,2,1
+Canada,Winnipeg,University of Manitoba,Computer Science,Master,1,4,3
+Canada,Quebec City,Laval University,Computer Science,Bachelor,0,2,1
+Canada,Quebec City,Laval University,Computer Science,Master,1,3,3
+Canada,Saskatoon,University of Saskatchewan,Computer Science,Bachelor,0,2,1
+Canada,Saskatoon,University of Saskatchewan,Computer Science,Master,1,3,3
+Canada,St. John's,Memorial University,Computer Science,Bachelor,0,2,1
+Canada,St. John's,Memorial University,Computer Science,Master,1,3,3
+Canada,Regina,University of Regina,Computer Science,Bachelor,0,2,1
+Canada,Regina,University of Regina,Computer Science,Master,1,3,3
+Canada,Sherbrooke,University of Sherbrooke,Computer Science,Bachelor,0,2,1
+Canada,Sherbrooke,University of Sherbrooke,Computer Science,Master,1,3,3
+Canada,Windsor,University of Windsor,Computer Science,Bachelor,0,2,1
+Canada,Windsor,University of Windsor,Computer Science,Master,1,3,3
+Canada,Moncton,University of New Brunswick,Computer Science,Bachelor,0,2,1
+Canada,Moncton,University of New Brunswick,Computer Science,Master,1,3,3
+Canada,Trois-Rivieres,UQTR,Computer Science,Bachelor,0,2,1
+Canada,Trois-Rivieres,UQTR,Computer Science,Master,1,3,3
+Canada,Thunder Bay,Lakehead University,Computer Science,Bachelor,0,2,1
+Canada,Thunder Bay,Lakehead University,Computer Science,Master,1,3,3
+Canada,Sudbury,Laurentian University,Computer Science,Bachelor,0,2,1
+Canada,Sudbury,Laurentian University,Computer Science,Master,1,3,3
+Canada,Prince George,UNBC,Computer Science,Bachelor,0,2,1
+Canada,Prince George,UNBC,Computer Science,Master,1,3,3
+Australia,Melbourne,University of Melbourne,Computer Science,Bachelor,0,2,5
+Australia,Melbourne,University of Melbourne,Computer Science,Master,0,4,5
+Australia,Melbourne,University of Melbourne,Computer Science,PhD,0,1,1
+Australia,Sydney,University of Sydney,Computer Science,Bachelor,0,2,5
+Australia,Sydney,University of Sydney,Computer Science,Master,0,4,5
+Australia,Sydney,University of Sydney,Computer Science,PhD,0,1,6
+Australia,Canberra,Australian National University,Computer Science,Bachelor,0,2,5
+Australia,Canberra,Australian National University,Computer Science,Master,0,4,5
+Australia,Canberra,Australian National University,Computer Science,PhD,0,2,1
+Australia,Brisbane,University of Queensland,Computer Science,Bachelor,0,2,5
+Australia,Brisbane,University of Queensland,Computer Science,Master,0,4,5
+Australia,Brisbane,University of Queensland,Computer Science,PhD,0,2,1
+Australia,Sydney,University of New South Wales,Computer Science,Bachelor,0,2,5
+Australia,Sydney,University of New South Wales,Computer Science,Master,0,4,5
+Australia,Sydney,University of New South Wales,Computer Science,PhD,0,1,1
+Australia,Melbourne,Monash University,Computer Science,Bachelor,0,2,5
+Australia,Melbourne,Monash University,Computer Science,Master,0,4,5
+Australia,Melbourne,Monash University,Computer Science,PhD,0,2,1
+Australia,Adelaide,University of Adelaide,Computer Science,Bachelor,0,2,1
+Australia,Adelaide,University of Adelaide,Computer Science,Master,0,4,5
+Australia,Adelaide,University of Adelaide,Computer Science,PhD,0,2,1
+Australia,Perth,University of Western Australia,Computer Science,Bachelor,0,2,1
+Australia,Perth,University of Western Australia,Computer Science,Master,0,4,5
+Australia,Perth,University of Western Australia,Computer Science,PhD,0,2,1
+Australia,Brisbane,Queensland University of Technology,Computer Science,Bachelor,0,2,1
+Australia,Brisbane,Queensland University of Technology,Computer Science,Master,0,4,5
+Australia,Brisbane,Queensland University of Technology,Computer Science,PhD,0,2,1
+Australia,Sydney,University of Technology Sydney,Computer Science,Bachelor,0,2,5
+Australia,Sydney,University of Technology Sydney,Computer Science,Master,0,4,5
+Australia,Sydney,University of Technology Sydney,Computer Science,PhD,0,2,1
+Australia,Melbourne,RMIT University,Computer Science,Bachelor,0,2,5
+Australia,Melbourne,RMIT University,Computer Science,Master,0,4,5
+Australia,Melbourne,RMIT University,Computer Science,PhD,0,2,1
+Australia,Wollongong,University of Wollongong,Computer Science,Bachelor,0,2,1
+Australia,Wollongong,University of Wollongong,Computer Science,Master,0,4,3
+Australia,Wollongong,University of Wollongong,Computer Science,PhD,0,2,1
+Australia,Newcastle,University of Newcastle,Computer Science,Bachelor,0,2,1
+Australia,Newcastle,University of Newcastle,Computer Science,Master,0,4,3
+Australia,Newcastle,University of Newcastle,Computer Science,PhD,0,2,1
+Australia,Hobart,University of Tasmania,Computer Science,Bachelor,0,2,3
+Australia,Hobart,University of Tasmania,Computer Science,Master,0,4,3
+Australia,Hobart,University of Tasmania,Computer Science,PhD,0,2,1
+Australia,Gold Coast,Griffith University,Computer Science,Bachelor,0,2,1
+Australia,Gold Coast,Griffith University,Computer Science,Master,0,4,3
+Australia,Gold Coast,Griffith University,Computer Science,PhD,0,2,1
+Australia,Canberra,University of Canberra,Computer Science,Bachelor,0,2,1
+Australia,Canberra,University of Canberra,Computer Science,Master,0,4,5
+Australia,Canberra,University of Canberra,Computer Science,PhD,0,2,1
+Australia,Townsville,James Cook University,Computer Science,Bachelor,0,2,3
+Australia,Townsville,James Cook University,Computer Science,Master,0,4,3
+Australia,Townsville,James Cook University,Computer Science,PhD,0,2,1
+Australia,Armidale,University of New England,Computer Science,Bachelor,0,2,3
+Australia,Armidale,University of New England,Computer Science,Master,0,4,3
+Australia,Armidale,University of New England,Computer Science,PhD,0,2,1
+Australia,Toowoomba,University of Southern Queensland,Computer Science,Bachelor,0,2,3
+Australia,Toowoomba,University of Southern Queensland,Computer Science,Master,0,4,3
+Australia,Toowoomba,University of Southern Queensland,Computer Science,PhD,0,2,1
+Australia,Ballarat,Federation University,Computer Science,Bachelor,0,2,3
+Australia,Ballarat,Federation University,Computer Science,Master,0,4,3
+Australia,Ballarat,Federation University,Computer Science,PhD,0,2,1
+Australia,Lismore,Southern Cross University,Computer Science,Bachelor,0,2,3
+Australia,Lismore,Southern Cross University,Computer Science,Master,1,4,3
+Australia,Lismore,Southern Cross University,Computer Science,PhD,0,2,1
+USA,Boston,MIT,Computer Science,Master,0,4,5
+UK,London,Imperial College London,Data Science,Master,0,4,5
+Germany,Munich,TU Munich,Mechanical Engineering,Master,1,3,4
+Canada,Toronto,University of Toronto,Business Analytics,Master,0,4,5
+Australia,Melbourne,University of Melbourne,Artificial Intelligence,PhD,0,2,1
+USA,Stanford,Stanford University,Physics,PhD,0,1,6
+UK,Edinburgh,University of Edinburgh,Chemistry,Master,0,4,3
+Germany,Berlin,Humboldt University,Computer Science,Bachelor,2,0,4
+Canada,Vancouver,University of British Columbia,Environmental Science,Master,0,4,5
+Australia,Sydney,University of Sydney,Biotechnology,PhD,0,2,1
+USA,Berkeley,UC Berkeley,Mathematics,Master,0,4,5
+UK,Manchester,University of Manchester,Engineering,Bachelor,0,2,3
+Germany,Hamburg,University of Hamburg,Physics,Master,1,3,4
+Canada,Montreal,McGill University,Computer Science,PhD,0,2,1
+Australia,Brisbane,University of Queensland,Data Science,Master,0,4,3
+USA,New York,Columbia University,Economics,Master,0,4,5
+UK,Oxford,University of Oxford,Computer Science,PhD,0,2,1
+Germany,Dresden,TU Dresden,Mechanical Engineering,Bachelor,2,0,2
+Canada,Ottawa,University of Ottawa,Artificial Intelligence,Master,0,4,3
+Australia,Perth,University of Western Australia,Physics,Master,1,4,3
+USA,Atlanta,Georgia Tech,Engineering,PhD,0,1,6
+UK,Bristol,University of Bristol,Data Science,Master,0,4,3
+Germany,Frankfurt,Goethe University,Computer Science,Master,1,3,4
+Canada,Calgary,University of Calgary,Mathematics,Bachelor,0,2,1
+Australia,Adelaide,University of Adelaide,Chemistry,PhD,0,2,1
+USA,Los Angeles,UCLA,Computer Science,Master,0,4,5
+UK,Glasgow,University of Glasgow,Physics,Bachelor,0,2,3
+Germany,Stuttgart,University of Stuttgart,Engineering,Master,1,3,4
+Canada,Edmonton,University of Alberta,Data Science,Master,0,4,3
+Australia,Canberra,Australian National University,Computer Science,PhD,0,2,1
+USA,Austin,UT Austin,Mathematics,Master,0,4,5
+UK,Leeds,University of Leeds,Chemistry,PhD,0,2,1
+Germany,Heidelberg,Heidelberg University,Physics,Bachelor,2,0,4
+Canada,Halifax,Dalhousie University,Engineering,Master,0,4,3
+Australia,Gold Coast,Griffith University,Data Science,Master,1,4,3
+USA,Seattle,University of Washington,Computer Science,PhD,0,1,6
+UK,Sheffield,University of Sheffield,Engineering,Master,1,4,3
+Germany,Cologne,University of Cologne,Mathematics,Master,1,3,4
+Canada,Quebec City,Laval University,Physics,Bachelor,0,2,3
+Australia,Newcastle,University of Newcastle,Chemistry,Master,1,4,3
+USA,Pittsburgh,Carnegie Mellon,Data Science,Master,0,4,5
+UK,Nottingham,University of Nottingham,Computer Science,PhD,0,2,1
+Germany,Bonn,University of Bonn,Engineering,Master,1,3,4
+Canada,Victoria,University of Victoria,Mathematics,Master,0,4,3
+Australia,Hobart,University of Tasmania,Physics,Bachelor,0,2,3
+USA,San Diego,UC San Diego,Chemistry,PhD,0,1,6
+UK,Durham,Durham University,Engineering,Master,1,4,3
+Germany,Aachen,RWTH Aachen,Computer Science,Bachelor,2,0,4
+Canada,Winnipeg,University of Manitoba,Data Science,Master,1,4,3
+Australia,Wollongong,University of Wollongong,Mathematics,PhD,0,2,1
+USA,San Francisco,UC Berkeley Extension,Data Science,Master,0,4,5
+UK,London,King's College London,Computer Science,Master,0,4,5
+Switzerland,Zurich,ETH Zurich,Computer Science,Master,1,3,4
+France,Paris,Sorbonne University,Data Analytics,Master,1,3,4
+Ireland,Dublin,Trinity College Dublin,Computer Science,PhD,0,2,1
+USA,Chicago,University of Chicago,Data Science,Master,0,4,5
+UK,Cambridge,Anglia Ruskin University,Data Analytics,Bachelor,0,2,1
+Switzerland,Lausanne,EPFL,Computer Science,PhD,0,2,1
+France,Lyon,University of Lyon,Data Science,Master,1,3,4
+Ireland,Cork,University College Cork,Computer Science,Master,1,3,4
+USA,Boston,Northeastern University,Data Analytics,Master,0,4,5
+UK,Edinburgh,Heriot-Watt University,Computer Science,Master,1,4,3
+Switzerland,Geneva,University of Geneva,Data Science,Master,1,3,4
+France,Toulouse,University of Toulouse,Computer Science,Bachelor,2,0,4
+Ireland,Galway,NUI Galway,Data Analytics,Master,1,3,4
+USA,Seattle,University of Washington,Data Science,PhD,0,1,6
+UK,Birmingham,University of Birmingham,Computer Science,Master,1,4,3
+Switzerland,Basel,University of Basel,Data Science,Master,1,3,4
+France,Bordeaux,University of Bordeaux,Data Analytics,Master,1,3,4
+Ireland,Limerick,University of Limerick,Computer Science,Bachelor,2,2,1
+USA,Austin,UT Austin,Computer Science,Master,0,4,5
+UK,Manchester,University of Salford,Data Science,Master,1,4,3
+Switzerland,St. Gallen,University of St. Gallen,Data Analytics,Master,1,3,4
+France,Nice,University of Nice,Computer Science,Master,1,3,4
+Ireland,Maynooth,Maynooth University,Data Science,PhD,2,0,2
+USA,Denver,University of Denver,Data Analytics,Master,0,4,5
+UK,Leeds,Leeds Beckett University,Computer Science,Bachelor,0,2,3
+Switzerland,Bern,University of Bern,Data Science,Master,1,3,4
+France,Lille,University of Lille,Data Analytics,PhD,2,0,2
+Ireland,Waterford,Waterford IT,Computer Science,Master,1,3,4
+USA,Portland,Portland State University,Data Science,Master,0,4,5
+UK,Bristol,UWE Bristol,Computer Science,Master,1,4,3
+Switzerland,Lugano,USI Lugano,Data Analytics,Master,1,3,4
+France,Strasbourg,University of Strasbourg,Computer Science,Master,1,3,4
+Ireland,Sligo,IT Sligo,Data Science,Bachelor,2,0,2
+USA,Minneapolis,University of Minnesota,Computer Science,PhD,0,1,6
+UK,Cardiff,Cardiff University,Data Analytics,Master,1,4,3
+Switzerland,Fribourg,University of Fribourg,Computer Science,Master,1,3,4
+France,Grenoble,Grenoble INP,Data Science,Master,1,3,4
+Ireland,Athlone,Athlone IT,Data Analytics,Master,1,3,0
+Norway,Oslo,University of Oslo,Computer Science,Master,1,3,4
+Finland,Helsinki,University of Helsinki,Data Science,Master,1,3,4
+Germany,Berlin,Technical University Berlin,Mechanical Engineering,Master,1,3,4
+Denmark,Copenhagen,University of Copenhagen,Physics,PhD,2,0,2
+Norway,Trondheim,NTNU,Robotics,Master,1,3,4
+Finland,Espoo,Aalto University,Computer Engineering,Bachelor,2,0,4
+Germany,Munich,LMU Munich,Mathematics,PhD,2,0,2
+Denmark,Aarhus,Aarhus University,Data Analytics,Master,1,3,4
+Norway,Bergen,University of Bergen,Artificial Intelligence,Master,1,3,4
+Finland,Tampere,Tampere University,Software Engineering,Master,1,3,4
+Germany,Dresden,TU Dresden,Computer Science,Bachelor,2,0,4
+Denmark,Odense,University of Southern Denmark,Biotechnology,Master,1,3,4
+Norway,Tromsø,UiT Arctic University,Marine Technology,PhD,2,0,2
+Finland,Turku,University of Turku,Bioinformatics,Master,1,3,4
+Germany,Hamburg,TU Hamburg,Electrical Engineering,Master,1,3,4
+Denmark,Aalborg,Aalborg University,Energy Engineering,Bachelor,2,0,4
+Norway,Stavanger,University of Stavanger,Petroleum Engineering,Master,1,3,4
+Finland,Oulu,University of Oulu,Computer Science,PhD,2,0,2
+Germany,Stuttgart,University of Stuttgart,Aerospace Engineering,Master,1,3,4
+Denmark,Roskilde,Roskilde University,Environmental Science,Master,1,3,4
+Norway,Ås,Norwegian University of Life Sciences,Biotechnology,Master,1,3,4
+Finland,Vaasa,University of Vaasa,Industrial Management,Master,1,3,0
+Germany,Karlsruhe,KIT,Mechatronics,PhD,2,0,2
+Denmark,Lyngby,Technical University of Denmark,Quantum Engineering,Master,1,3,4
+Norway,Bodø,Nord University,Marine Biology,Bachelor,2,0,4
+Finland,Jyväskylä,University of Jyväskylä,Data Science,Master,1,3,0
+Germany,Darmstadt,TU Darmstadt,Computer Engineering,Master,1,3,4
+Denmark,Kolding,University of Southern Denmark,Software Engineering,PhD,2,0,2
+Norway,Gjøvik,NTNU Gjøvik,Information Security,Master,1,3,0
+Finland,Lappeenranta,LUT University,Industrial Engineering,Master,1,3,0
+Germany,Bremen,University of Bremen,Robotics,Master,1,3,4
+Denmark,Esbjerg,University of Southern Denmark,Environmental Engineering,Master,1,3,4
+Norway,Kristiansand,University of Agder,Renewable Energy,PhD,2,0,2
+Finland,Kuopio,University of Eastern Finland,Environmental Science,Bachelor,2,0,2
+Germany,Aachen,RWTH Aachen,Materials Science,Master,1,3,4
+Denmark,Slagelse,University of Copenhagen,Bioinformatics,Master,1,3,4
+Norway,Horten,University of South-Eastern Norway,Systems Engineering,Master,1,3,0
+Finland,Joensuu,University of Eastern Finland,Forestry Sciences,PhD,2,0,2
+Germany,Jena,University of Jena,Photonics,Master,1,3,4
+Denmark,Herning,Aarhus University,Engineering Management,Master,1,3,0
+New Zealand,Auckland,University of Auckland,Computer Science,Master,0,4,3
+USA,Boston,Northeastern University,Data Science,Master,0,4,5
+Sweden,Stockholm,KTH Royal Institute,Engineering Physics,Master,1,3,4
+Netherlands,Amsterdam,University of Amsterdam,Artificial Intelligence,PhD,0,2,1
+Portugal,Lisbon,University of Lisbon,Computer Engineering,Master,1,3,0
+New Zealand,Wellington,Victoria University,Data Analytics,Master,1,4,3
+USA,Austin,UT Austin,Robotics,PhD,0,1,6
+Sweden,Uppsala,Uppsala University,Mathematics,Bachelor,2,0,4
+Netherlands,Rotterdam,Erasmus University,Business Analytics,Master,1,3,4
+Portugal,Porto,University of Porto,Software Engineering,Master,1,3,0
+New Zealand,Christchurch,University of Canterbury,Mechanical Engineering,PhD,0,2,1
+USA,San Diego,UC San Diego,Biotechnology,Master,0,4,5
+Sweden,Gothenburg,Chalmers University,Sustainable Energy,Master,1,3,4
+Netherlands,Delft,TU Delft,Computer Science,Master,1,3,4
+Portugal,Coimbra,University of Coimbra,Data Science,Bachelor,2,0,2
+New Zealand,Dunedin,University of Otago,Information Systems,Master,1,4,3
+USA,Seattle,University of Washington,Computer Engineering,Master,0,4,5
+Sweden,Lund,Lund University,Physics,PhD,2,0,2
+Netherlands,Eindhoven,TU Eindhoven,Artificial Intelligence,Master,1,3,4
+Portugal,Braga,University of Minho,Computer Science,Master,1,3,0
+New Zealand,Hamilton,University of Waikato,Environmental Science,Master,1,4,3
+USA,Atlanta,Georgia Tech,Machine Learning,PhD,0,1,6
+Sweden,Linköping,Linköping University,Computer Science,Master,1,3,4
+Netherlands,Utrecht,Utrecht University,Data Science,Bachelor,2,0,3
+Portugal,Aveiro,University of Aveiro,Robotics,PhD,2,0,2
+New Zealand,Palmerston North,Massey University,Computer Engineering,Bachelor,0,2,3
+USA,Pittsburgh,Carnegie Mellon,Software Engineering,Master,0,4,5
+Sweden,Umeå,Umeå University,Artificial Intelligence,Master,1,3,0
+Netherlands,Groningen,University of Groningen,Computing Science,PhD,2,0,2
+Portugal,Faro,University of Algarve,Information Systems,Master,1,3,0
+New Zealand,Auckland,AUT University,Data Analytics,Master,1,4,3
+USA,Raleigh,NC State University,Computer Science,Master,0,4,5
+Sweden,Karlstad,Karlstad University,Information Systems,Bachelor,2,0,2
+Netherlands,Tilburg,Tilburg University,Data Science,Master,1,3,4
+Portugal,Vila Real,UTAD,Computer Engineering,Master,1,3,0
+New Zealand,Christchurch,Lincoln University,Environmental Computing,PhD,0,2,1
+USA,Davis,UC Davis,Data Science,Master,0,4,5
+Sweden,Växjö,Linnaeus University,Software Engineering,Master,1,3,0
+Netherlands,Wageningen,Wageningen University,Bioinformatics,Master,1,3,4
+Portugal,Funchal,University of Madeira,Computing,Bachelor,2,0,2
+Spain,Madrid,Universidad Politécnica de Madrid,Computer Science,Master,1,3,4
+Italy,Milan,Politecnico di Milano,Data Engineering,Master,1,3,4
+Greece,Athens,National Technical University,Electrical Engineering,PhD,2,0,2
+Austria,Vienna,TU Wien,Software Engineering,Master,1,3,4
+Mexico,Mexico City,UNAM,Computer Engineering,Bachelor,2,0,2
+Spain,Barcelona,Universitat Politècnica Catalunya,Artificial Intelligence,Master,1,3,4
+Italy,Rome,Sapienza University,Robotics,PhD,2,0,2
+Greece,Thessaloniki,Aristotle University,Computer Engineering,Master,1,3,0
+Austria,Graz,TU Graz,Mechanical Engineering,Bachelor,2,0,2
+Mexico,Monterrey,Tecnológico de Monterrey,Data Science,Master,1,3,0
+Spain,Valencia,Universitat de València,Data Science,Master,1,3,0
+Italy,Turin,Politecnico di Torino,Computer Engineering,Master,1,3,4
+Greece,Patras,University of Patras,Electronics,PhD,2,0,2
+Austria,Linz,Johannes Kepler University,Artificial Intelligence,Master,1,3,0
+Mexico,Guadalajara,Universidad de Guadalajara,Software Engineering,Bachelor,2,0,2
+Spain,Seville,Universidad de Sevilla,Robotics,Master,1,3,0
+Italy,Bologna,University of Bologna,Information Technology,PhD,2,0,2
+Greece,Heraklion,University of Crete,Computer Science,Master,1,3,0
+Austria,Salzburg,University of Salzburg,Data Analytics,Bachelor,2,0,2
+Mexico,Puebla,UDLAP,Computer Engineering,Master,1,3,0
+Spain,Bilbao,University of the Basque Country,Computer Science,PhD,2,0,2
+Italy,Florence,University of Florence,Cybersecurity,Master,1,3,4
+Greece,Volos,University of Thessaly,Digital Systems,Master,1,3,0
+Austria,Innsbruck,University of Innsbruck,Mechatronics,Master,1,3,0
+Mexico,Queretaro,Tecnologico de Monterrey,Data Analytics,Bachelor,2,0,2
+Spain,Granada,University of Granada,Artificial Intelligence,Master,1,3,0
+Italy,Naples,University of Naples,Software Engineering,PhD,2,0,2
+Greece,Ioannina,University of Ioannina,Information Systems,Bachelor,2,0,2
+Austria,Klagenfurt,University of Klagenfurt,Data Science,Master,1,3,0
+Mexico,Merida,Universidad Autonoma de Yucatan,Computer Engineering,Master,1,3,0
+Spain,Zaragoza,University of Zaragoza,Robotics,Master,1,3,0
+Italy,Pisa,University of Pisa,Computer Engineering,Master,1,3,4
+Greece,Rhodes,University of the Aegean,Digital Innovation,Master,1,3,0
+Austria,Leoben,Montanuniversität Leoben,Industrial Engineering,PhD,2,0,2
+Mexico,Tijuana,CETYS Universidad,Information Technology,Bachelor,2,0,2
+Spain,Salamanca,University of Salamanca,Data Science,PhD,2,0,2
+Italy,Padua,University of Padua,Artificial Intelligence,Master,1,3,4
+Greece,Chania,Technical University of Crete,Electronic Engineering,Master,1,3,0
+Austria,Dornbirn,FH Vorarlberg,Software Development,Bachelor,2,0,2
+Mexico,San Luis Potosi,UASLP,Computer Systems,Master,1,3,0
+Turkey,Istanbul,Bogazici University,Computer Engineering,Master,1,3,0
+Greece,Athens,Athens University of Economics,Data Science,Master,1,3,0
+Belgium,Leuven,KU Leuven,Artificial Intelligence,PhD,2,0,2
+Hungary,Budapest,Budapest University of Technology,Software Engineering,Master,1,3,0
+Russia,Moscow,Moscow State University,Computer Science,Bachelor,2,0,2
+Turkey,Ankara,Middle East Technical University,Data Engineering,Master,1,3,0
+Greece,Thessaloniki,University of Macedonia,Information Systems,PhD,2,0,2
+Belgium,Ghent,Ghent University,Computer Science,Master,1,3,4
+Hungary,Debrecen,University of Debrecen,Mechatronics,Bachelor,2,0,2
+Russia,Saint Petersburg,ITMO University,Data Science,Master,1,3,0
+Turkey,Izmir,Ege University,Electronics Engineering,PhD,2,0,2
+Greece,Patras,University of Patras,Computer Engineering,Master,1,3,0
+Belgium,Brussels,Vrije Universiteit Brussel,Robotics,Master,1,3,4
+Hungary,Szeged,University of Szeged,Computer Science,PhD,2,0,2
+Russia,Novosibirsk,Novosibirsk State University,Mathematics,Master,1,3,0
+Turkey,Eskisehir,Anadolu University,Information Systems,Bachelor,2,0,2
+Greece,Heraklion,University of Crete,Data Analytics,Master,1,3,0
+Belgium,Antwerp,University of Antwerp,Computer Science,PhD,2,0,2
+Hungary,Pecs,University of Pecs,Software Development,Master,1,3,0
+Russia,Kazan,Kazan Federal University,Artificial Intelligence,Bachelor,2,0,2
+Turkey,Bursa,Uludag University,Computer Science,Master,1,3,0
+Greece,Volos,University of Thessaly,Cybersecurity,PhD,2,0,2
+Belgium,Louvain,UCLouvain,Data Engineering,Master,1,3,0
+Hungary,Gyor,Szechenyi Istvan University,Robotics,Bachelor,2,0,2
+Russia,Tomsk,Tomsk State University,Software Engineering,Master,1,3,0
+Turkey,Antalya,Akdeniz University,Data Science,PhD,2,0,2
+Greece,Piraeus,University of Piraeus,Information Technology,Master,1,3,0
+Belgium,Hasselt,Hasselt University,Artificial Intelligence,Bachelor,2,0,2
+Hungary,Miskolc,University of Miskolc,Computer Engineering,Master,1,3,0
+Russia,Yekaterinburg,Ural Federal University,Data Analytics,PhD,2,0,2
+Turkey,Kayseri,Erciyes University,Software Engineering,Master,1,3,0
+Greece,Xanthi,Democritus University,Computer Engineering,Bachelor,2,0,2
+Belgium,Liege,University of Liege,Data Science,PhD,2,0,2
+Hungary,Veszprem,University of Pannonia,Information Systems,Master,1,3,0
+Russia,Samara,Samara State University,Computer Science,Master,1,3,0
+Turkey,Konya,Selcuk University,Artificial Intelligence,Bachelor,2,0,2
+Greece,Chios,University of the Aegean,Digital Systems,Master,1,3,0
+Belgium,Mons,University of Mons,Computer Engineering,Master,1,3,0
+Hungary,Kecskemet,John von Neumann University,Data Analytics,PhD,2,0,2
+Russia,Rostov-on-Don,Southern Federal University,Information Technology,Bachelor,2,0,2
+Brazil,Sao Paulo,University of Sao Paulo,Computer Science,Master,1,3,0
+India,Bangalore,Indian Institute of Science,Data Science,PhD,2,0,2
+Thailand,Bangkok,Chulalongkorn University,Software Engineering,Master,1,3,0
+Egypt,Cairo,Cairo University,Computer Engineering,Bachelor,2,0,2
+Singapore,Singapore,National University of Singapore,Artificial Intelligence,Master,0,4,3
+UAE,Dubai,University of Dubai,Data Analytics,Master,1,4,3
+Brazil,Rio de Janeiro,PUC-Rio,Information Systems,PhD,2,0,2
+India,Mumbai,IIT Bombay,Computer Engineering,Master,1,3,0
+Thailand,Chiang Mai,Chiang Mai University,Data Science,Bachelor,2,0,2
+Singapore,Singapore,Nanyang Technological University,Computer Science,PhD,0,2,1
+UAE,Abu Dhabi,Khalifa University,Robotics,Master,1,4,3
+Brazil,Campinas,UNICAMP,Computer Engineering,Master,1,3,0
+India,Delhi,IIT Delhi,Artificial Intelligence,PhD,2,0,2
+Thailand,Khon Kaen,Khon Kaen University,Information Technology,Master,1,3,0
+Egypt,Alexandria,Alexandria University,Software Engineering,Master,1,3,0
+Singapore,Singapore,Singapore Management University,Data Analytics,Bachelor,0,2,1
+UAE,Sharjah,American University of Sharjah,Computer Science,PhD,0,2,1
+Brazil,Porto Alegre,UFRGS,Data Science,Bachelor,2,0,2
+India,Chennai,IIT Madras,Software Engineering,Master,1,3,0
+Thailand,Phuket,Prince of Songkla University,Computer Engineering,Master,1,3,0
+Egypt,Giza,Ain Shams University,Data Science,PhD,2,0,2
+Singapore,Singapore,Singapore University of Technology,Artificial Intelligence,Master,0,4,3
+UAE,Ajman,Ajman University,Information Systems,Bachelor,2,2,1
+Brazil,Recife,UFPE,Computer Engineering,Master,1,3,0
+India,Hyderabad,IIT Hyderabad,Data Analytics,PhD,2,0,2
+Thailand,Hat Yai,Prince of Songkla University,Software Engineering,Bachelor,2,0,2
+Egypt,Port Said,Port Said University,Computer Science,Master,1,3,0
+Singapore,Singapore,SUTD,Robotics,PhD,0,2,1
+UAE,Al Ain,UAE University,Data Science,Master,1,3,3
+Brazil,Florianopolis,UFSC,Information Technology,PhD,2,0,2
+India,Pune,IIT Pune,Computer Science,Master,1,3,0
+Thailand,Nakhon Ratchasima,Suranaree University,Data Engineering,Master,1,3,0
+Egypt,Mansoura,Mansoura University,Information Systems,Bachelor,2,0,2
+Singapore,Singapore,SIM Global Education,Software Engineering,Bachelor,0,2,1
+UAE,Ras Al Khaimah,RAK University,Computer Engineering,Master,1,3,3
+Brazil,Salvador,UFBA,Data Science,Master,1,3,0
+India,Kanpur,IIT Kanpur,Artificial Intelligence,PhD,2,0,2
+Thailand,Songkhla,Thaksin University,Computer Engineering,Bachelor,2,0,2
+Egypt,Aswan,Aswan University,Data Analytics,Master,1,3,0
+UAE,Fujairah,Fujairah University,Information Technology,Bachelor,2,0,2
+Iceland,Reykjavik,University of Iceland,Computer Science,Master,1,3,4
+Colombia,Bogota,Universidad Nacional,Software Engineering,Master,1,3,0
+Poland,Warsaw,University of Warsaw,Data Science,PhD,2,0,2
+Romania,Bucharest,University Politehnica,Computer Engineering,Bachelor,2,0,2
+Luxembourg,Luxembourg City,University of Luxembourg,Artificial Intelligence,Master,1,3,4
+Indonesia,Jakarta,University of Indonesia,Information Systems,Master,1,3,0
+Iceland,Akureyri,University of Akureyri,Data Analytics,Bachelor,2,0,4
+Colombia,Medellin,Universidad de Antioquia,Computer Science,PhD,2,0,2
+Poland,Krakow,Jagiellonian University,Software Development,Master,1,3,0
+Romania,Cluj-Napoca,Babes-Bolyai University,Data Science,Master,1,3,0
+Luxembourg,Esch-sur-Alzette,Luxembourg School of Business,Data Engineering,Master,1,3,4
+Indonesia,Bandung,Institut Teknologi Bandung,Computer Engineering,PhD,2,0,2
+Iceland,Reykjavik,Reykjavik University,Robotics,Master,1,3,4
+Colombia,Cali,Universidad del Valle,Information Technology,Bachelor,2,0,2
+Poland,Wroclaw,Wroclaw University of Technology,Artificial Intelligence,Master,1,3,0
+Romania,Timisoara,Politehnica University,Software Engineering,PhD,2,0,2
+Luxembourg,Belval,Luxembourg Institute of Science,Computer Science,Bachelor,2,0,4
+Indonesia,Yogyakarta,Gadjah Mada University,Data Science,Master,1,3,0
+Iceland,Hafnarfjordur,Iceland University of Arts,Digital Design,Master,1,3,4
+Colombia,Barranquilla,Universidad del Norte,Computer Engineering,Master,1,3,0
+Poland,Poznan,Adam Mickiewicz University,Computer Science,PhD,2,0,2
+Romania,Iasi,Alexandru Ioan Cuza University,Information Systems,Master,1,3,0
+Luxembourg,Kirchberg,Sacred Heart University,Data Analytics,Master,1,3,4
+Indonesia,Surabaya,Institut Teknologi Sepuluh,Software Engineering,Bachelor,2,0,2
+Iceland,Kopavogur,Bifrost University,Digital Business,Bachelor,2,0,4
+Colombia,Bucaramanga,UIS,Data Science,PhD,2,0,2
+Poland,Gdansk,Gdansk University of Technology,Cybersecurity,Master,1,3,0
+Romania,Brasov,Transilvania University,Computer Engineering,Bachelor,2,0,2
+Luxembourg,Differdange,Miami University Dolibois,Information Technology,Master,1,3,4
+Indonesia,Malang,Brawijaya University,Artificial Intelligence,Master,1,3,0
+Poland,Lodz,Lodz University of Technology,Software Engineering,Master,1,3,0
+Romania,Constanta,Ovidius University,Data Analytics,Master,1,3,0
+Luxembourg,Walferdange,European Business University,Digital Innovation,Bachelor,2,0,4
+Indonesia,Semarang,Diponegoro University,Computer Science,PhD,2,0,2
+Iceland,Borgarnes,Agricultural University,Data Systems,Master,1,3,4
+Colombia,Cartagena,Universidad de Cartagena,Information Systems,Master,1,3,0
+Poland,Katowice,University of Silesia,Computer Engineering,Bachelor,2,0,2
+Romania,Craiova,University of Craiova,Software Development,PhD,2,0,2
+Luxembourg,Bertrange,Chamber of Commerce School,Business Analytics,Master,1,3,4
+Indonesia,Denpasar,Udayana University,Information Technology,Master,1,3,0
+Tunisia,Tunis,University of Tunis,Computer Science,Master,1,3,0
+Cyprus,Nicosia,University of Cyprus,Data Science,Master,1,3,0
+Croatia,Zagreb,University of Zagreb,Software Engineering,PhD,2,0,2
+Dominican Republic,Santo Domingo,INTEC,Computer Engineering,Bachelor,2,0,2
+Morocco,Rabat,Mohammed V University,Information Systems,Master,1,3,0
+Peru,Lima,PUCP,Data Analytics,Master,1,3,0
+Argentina,Buenos Aires,University of Buenos Aires,Computer Science,PhD,2,0,2
+Tunisia,Sfax,University of Sfax,Artificial Intelligence,Master,1,3,0
+Cyprus,Limassol,Cyprus University of Technology,Software Development,Bachelor,2,0,2
+Croatia,Split,University of Split,Data Engineering,Master,1,3,0
+Dominican Republic,Santiago,PUCMM,Information Technology,Master,1,3,0
+Morocco,Casablanca,Hassan II University,Computer Engineering,PhD,2,0,2
+Peru,Arequipa,Universidad San Agustin,Software Engineering,Bachelor,2,0,2
+Argentina,Cordoba,National University of Cordoba,Data Science,Master,1,3,0
+Tunisia,Sousse,University of Sousse,Computer Systems,Bachelor,2,0,2
+Cyprus,Larnaca,American University Cyprus,Artificial Intelligence,PhD,2,0,2
+Croatia,Rijeka,University of Rijeka,Information Systems,Master,1,3,0
+Dominican Republic,La Romana,Universidad Central Este,Computer Science,Bachelor,2,0,2
+Morocco,Fez,University of Al Quaraouiyine,Data Analytics,Master,1,3,0
+Peru,Trujillo,Universidad Nacional de Trujillo,Software Development,PhD,2,0,2
+Argentina,Rosario,National University of Rosario,Computer Engineering,Master,1,3,0
+Tunisia,Monastir,University of Monastir,Data Science,PhD,2,0,2
+Cyprus,Famagusta,Eastern Mediterranean University,Software Engineering,Master,1,3,0
+Croatia,Osijek,University of Osijek,Computer Science,Bachelor,2,0,2
+Dominican Republic,San Pedro,UCNE,Information Systems,Master,1,3,0
+Morocco,Marrakech,Cadi Ayyad University,Artificial Intelligence,PhD,2,0,2
+Peru,Cusco,Universidad San Antonio Abad,Data Analytics,Master,1,3,0
+Argentina,La Plata,National University of La Plata,Software Development,Bachelor,2,0,2
+Tunisia,Gabes,University of Gabes,Computer Engineering,Master,1,3,0
+Croatia,Zadar,University of Zadar,Information Technology,PhD,2,0,2
+Cyprus,Paphos,Neapolis University,Data Science,Bachelor,2,0,2
+Dominican Republic,Puerto Plata,UTESA,Computer Science,PhD,2,0,2
+Morocco,Tangier,Abdelmalek Essaadi University,Software Engineering,Master,1,3,0
+Peru,Piura,Universidad de Piura,Information Systems,Master,1,3,0
+Argentina,Mendoza,National University of Cuyo,Data Analytics,PhD,2,0,2
+Tunisia,Bizerte,University of Carthage,Artificial Intelligence,Bachelor,2,0,2
+Cyprus,Girne,Girne American University,Computer Engineering,Master,1,3,0
+Croatia,Dubrovnik,University of Dubrovnik,Software Development,Master,1,3,0
+Morocco,Oujda,Mohammed I University,Computer Science,Bachelor,2,0,2
+Peru,Chiclayo,Universidad San Martin,Data Engineering,PhD,2,0,2
+Ecuador,Quito,Universidad San Francisco,Computer Science,Master,1,3,0
+Lebanon,Beirut,American University of Beirut,Data Science,Master,1,3,0
+Bahrain,Manama,University of Bahrain,Software Engineering,Bachelor,2,0,2
+Uruguay,Montevideo,Universidad de la Republica,Computer Engineering,PhD,2,0,2
+Bulgaria,Sofia,Sofia University,Information Systems,Master,1,3,0
+Ghana,Accra,University of Ghana,Data Analytics,Master,1,3,0
+Algeria,Algiers,University of Science and Technology,Computer Science,Bachelor,2,0,2
+Panama,Panama City,Universidad Tecnologica,Artificial Intelligence,Master,1,3,0
+Ecuador,Guayaquil,ESPOL,Software Development,PhD,2,0,2
+Lebanon,Byblos,Lebanese American University,Data Engineering,Master,1,3,0
+Bahrain,Riffa,Royal University for Women,Information Technology,Master,1,3,0
+Uruguay,Salto,Universidad ORT Uruguay,Computer Science,Master,1,3,0
+Bulgaria,Plovdiv,Plovdiv University,Data Science,Bachelor,2,0,2
+Ghana,Kumasi,Kwame Nkrumah University,Software Engineering,PhD,2,0,2
+Algeria,Oran,University of Oran,Computer Engineering,Master,1,3,0
+Panama,David,ISAE University,Data Analytics,Bachelor,2,0,2
+Ecuador,Cuenca,Universidad de Cuenca,Information Systems,Master,1,3,0
+Lebanon,Tripoli,Lebanese University,Computer Science,PhD,2,0,2
+Bahrain,Isa Town,Bahrain Polytechnic,Software Development,Bachelor,2,0,2
+Uruguay,Maldonado,Universidad Catolica,Data Science,Master,1,3,0
+Bulgaria,Varna,Technical University Varna,Computer Engineering,Master,1,3,0
+Ghana,Cape Coast,University of Cape Coast,Information Technology,Master,1,3,0
+Algeria,Constantine,University of Constantine,Data Analytics,PhD,2,0,2
+Panama,Santiago,Universidad Latina,Computer Science,Master,1,3,0
+Ecuador,Loja,UTPL,Artificial Intelligence,Bachelor,2,0,2
+Lebanon,Jounieh,Holy Spirit University,Software Engineering,Master,1,3,0
+Bahrain,Sakhir,Arabian Gulf University,Data Science,PhD,2,0,2
+Uruguay,Rivera,UTEC,Information Systems,Bachelor,2,0,2
+Bulgaria,Burgas,Burgas Free University,Computer Science,Master,1,3,0
+Ghana,Tamale,University for Development,Software Development,PhD,2,0,2
+Algeria,Annaba,Badji Mokhtar University,Computer Engineering,Master,1,3,0
+Panama,Chitré,Quality Leadership University,Data Analytics,Bachelor,2,0,2
+Ecuador,Ambato,Universidad Tecnica,Information Technology,PhD,2,0,2
+Lebanon,Sidon,Lebanese International,Computer Science,Bachelor,2,0,2
+Bahrain,Muharraq,Applied Science University,Data Engineering,Master,1,3,0
+Uruguay,Paysandu,Universidad de Paysandu,Software Engineering,Master,1,3,0
+Bulgaria,Ruse,University of Ruse,Artificial Intelligence,PhD,2,0,2
+Ghana,Ho,University of Health Sciences,Data Science,Master,1,3,0
+Algeria,Tlemcen,University of Tlemcen,Information Systems,Bachelor,2,0,2
+Panama,La Chorrera,Universidad Metropolitana,Computer Science,Master,1,3,0
+Bangladesh,Dhaka,Bangladesh University of Engineering,Computer Science,Master,1,3,0
+Kuwait,Kuwait City,Kuwait University,Data Science,Master,1,3,0
+Ukraine,Kyiv,Igor Sikorsky Kyiv Polytechnic,Software Engineering,Bachelor,2,0,2
+Slovenia,Ljubljana,University of Ljubljana,Computer Engineering,PhD,2,0,2
+Serbia,Belgrade,University of Belgrade,Information Systems,Master,1,3,0
+Iran,Tehran,Sharif University of Technology,Data Analytics,Master,1,3,0
+Uzbekistan,Tashkent,INHA University Tashkent,Computer Science,Bachelor,2,0,2
+El Salvador,San Salvador,Universidad Don Bosco,Software Development,Master,1,3,0
+Bangladesh,Chittagong,CUET,Artificial Intelligence,PhD,2,0,2
+Kuwait,Hawalli,American University Kuwait,Data Engineering,Master,1,3,0
+Ukraine,Lviv,Lviv Polytechnic,Computer Science,Master,1,3,0
+Slovenia,Maribor,University of Maribor,Data Science,Master,1,3,0
+Serbia,Novi Sad,University of Novi Sad,Software Engineering,PhD,2,0,2
+Iran,Isfahan,Isfahan University of Technology,Information Systems,Bachelor,2,0,2
+Uzbekistan,Samarkand,Samarkand State University,Data Analytics,Master,1,3,0
+El Salvador,Santa Ana,Universidad Catolica,Computer Engineering,Bachelor,2,0,2
+Bangladesh,Khulna,Khulna University,Software Development,Master,1,3,0
+Kuwait,Al Jahra,Gulf University for Science,Artificial Intelligence,PhD,2,0,2
+Ukraine,Kharkiv,Kharkiv Polytechnic,Data Science,Master,1,3,0
+Slovenia,Koper,University of Primorska,Information Technology,Bachelor,2,0,2
+Serbia,Nis,University of Nis,Computer Engineering,Master,1,3,0
+Iran,Mashhad,Ferdowsi University,Data Analytics,PhD,2,0,2
+Uzbekistan,Bukhara,Bukhara State University,Computer Science,Bachelor,2,0,2
+El Salvador,San Miguel,Universidad de Oriente,Information Systems,Master,1,3,0
+Bangladesh,Rajshahi,RUET,Software Engineering,Master,1,3,0
+Kuwait,Salmiya,Australian College Kuwait,Data Science,Bachelor,2,0,2
+Ukraine,Odesa,Odesa Polytechnic,Artificial Intelligence,PhD,2,0,2
+Slovenia,Nova Gorica,University of Nova Gorica,Computer Science,Master,1,3,0
+Serbia,Kragujevac,University of Kragujevac,Data Engineering,Bachelor,2,0,2
+Iran,Shiraz,Shiraz University,Software Development,Master,1,3,0
+Uzbekistan,Namangan,Namangan Institute,Information Technology,Master,1,3,0
+El Salvador,Sonsonate,Universidad de Sonsonate,Data Science,Bachelor,2,0,2
+Bangladesh,Sylhet,SUST,Computer Engineering,PhD,2,0,2
+Kuwait,Al Ahmadi,ACK,Software Engineering,Master,1,3,0
+Ukraine,Dnipro,Dnipro Polytechnic,Data Analytics,Master,1,3,0
+Slovenia,Celje,Faculty of Logistics,Information Systems,Bachelor,2,0,2
+Serbia,Subotica,University of Subotica,Computer Science,Master,1,3,0
+Iran,Tabriz,University of Tabriz,Artificial Intelligence,PhD,2,0,2
+Uzbekistan,Andijan,Andijan State University,Software Development,Master,1,3,0
+El Salvador,Santa Tecla,ITCA-FEPADE,Computer Engineering,Bachelor,2,0,2
+Malaysia,Kuala Lumpur,University of Malaya,Computer Science,Master,1,3,0
+Saudi Arabia,Riyadh,King Saud University,Data Science,PhD,2,0,2
+USA,Boston,Harvard University,Artificial Intelligence,Master,0,4,5
+UK,London,Imperial College,Computer Engineering,Master,0,4,5
+Spain,Madrid,Universidad Politecnica,Software Engineering,PhD,2,0,2
+Italy,Milan,Politecnico di Milano,Data Analytics,Master,1,3,4
+France,Paris,Sorbonne University,Computer Science,Master,1,3,4
+Malaysia,Penang,USM,Information Systems,Bachelor,2,0,2
+Saudi Arabia,Jeddah,King Abdulaziz University,Data Engineering,Master,1,3,0
+USA,Stanford,Stanford University,Computer Science,PhD,0,1,6
+UK,Cambridge,University of Cambridge,Artificial Intelligence,PhD,0,1,6
+Spain,Barcelona,Universitat de Barcelona,Data Science,Master,1,3,4
+Italy,Rome,Sapienza University,Software Engineering,Bachelor,2,0,4
+France,Lyon,École Normale Supérieure,Computer Engineering,Master,1,3,4
+Malaysia,Johor Bahru,UTM,Data Analytics,PhD,2,0,2
+Saudi Arabia,Dhahran,KFUPM,Computer Science,Master,1,3,0
+USA,Berkeley,UC Berkeley,Data Science,Master,0,4,5
+UK,Oxford,University of Oxford,Software Engineering,Master,0,4,5
+Spain,Valencia,Universidad de Valencia,Information Systems,PhD,2,0,2
+Italy,Turin,Politecnico di Torino,Artificial Intelligence,Master,1,3,4
+France,Toulouse,INSA Toulouse,Data Engineering,PhD,2,0,2
+Malaysia,Kuching,UNIMAS,Computer Science,Master,1,3,0
+Saudi Arabia,Medina,Islamic University,Software Development,Bachelor,2,0,2
+USA,MIT,Massachusetts,Robotics,PhD,0,1,6
+UK,Edinburgh,University of Edinburgh,Data Science,Master,0,4,3
+Spain,Seville,Universidad de Sevilla,Computer Engineering,Master,1,3,0
+Italy,Bologna,University of Bologna,Information Systems,PhD,2,0,2
+France,Marseille,Aix-Marseille University,Artificial Intelligence,Master,1,3,4
+Malaysia,Cyberjaya,Multimedia University,Data Analytics,Bachelor,2,0,2
+Saudi Arabia,Dammam,Imam Abdulrahman University,Computer Science,Master,1,3,0
+USA,New York,Columbia University,Data Science,Master,0,4,5
+UK,Manchester,University of Manchester,Software Engineering,PhD,0,2,1
+Spain,Granada,Universidad de Granada,Computer Science,Bachelor,2,0,2
+Italy,Florence,University of Florence,Data Engineering,Master,1,3,4
+France,Bordeaux,University of Bordeaux,Information Systems,PhD,2,0,2
+Malaysia,Bangi,UKM,Artificial Intelligence,Master,1,3,0
+Saudi Arabia,Taif,Taif University,Software Development,Master,1,3,0
+USA,Los Angeles,UCLA,Computer Engineering,PhD,0,1,6
+UK,Bristol,University of Bristol,Data Analytics,Master,0,4,3
+Spain,Bilbao,University of the Basque Country,Information Technology,Master,1,3,4
+Italy,Naples,University of Naples,Computer Science,Bachelor,2,0,2
+France,Nice,University of Nice,Data Science,Master,1,3,4
+Malaysia,Melaka,UTeM,Software Engineering,PhD,2,0,2
+Saudi Arabia,Tabuk,University of Tabuk,Computer Engineering,Bachelor,2,0,2
+USA,Chicago,University of Chicago,Artificial Intelligence,Master,0,4,5
+UK,Glasgow,University of Glasgow,Data Engineering,PhD,0,2,1
+Spain,Salamanca,University of Salamanca,Information Systems,Master,1,3,0
+Italy,Pisa,University of Pisa,Software Development,Master,1,3,4
+France,Lille,University of Lille,Computer Science,Bachelor,2,0,4
+Malaysia,Shah Alam,UiTM,Data Analytics,Master,1,3,0
+Saudi Arabia,Makkah,Umm Al-Qura University,Information Technology,PhD,2,0,2
+USA,San Francisco,Stanford University,Data Science,Master,0,4,5
+UK,Leeds,University of Leeds,Computer Engineering,Master,1,4,3
+Spain,Zaragoza,University of Zaragoza,Artificial Intelligence,PhD,2,0,2
+Italy,Padua,University of Padua,Software Engineering,Master,1,3,4
+France,Strasbourg,University of Strasbourg,Data Analytics,Master,1,3,4
+Malaysia,Nilai,USIM,Computer Science,Bachelor,2,0,2
+Saudi Arabia,Al-Ahsa,King Faisal University,Information Systems,Master,1,3,0
+USA,Seattle,University of Washington,Software Development,PhD,0,1,6
+UK,Nottingham,University of Nottingham,Data Engineering,Master,1,4,3

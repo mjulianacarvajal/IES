@@ -44,6 +44,8 @@ La app `app.py` integra los resultados del pipeline en un dashboard web:
 - **Mapa** (Plotly Mapbox): ciudades o países coloreados y dimensionados por costo total, matrícula, arriendo o número de programas; clic en un punto para ver sus universidades.
 - **Análisis**: top de países y programas, distribución por nivel, matrícula vs. costo total y matriz de correlación.
 - **Modelos y predicción**: comparación de modelos, silhouette de K-Means y calculadora de costo total con el mejor modelo guardado.
+- **Segmentación**: inercia y silueta para k = 2–8, segmentos k = 3, 5, 7 sobre el plano matrícula–costo y una proyección PCA, con el perfil de cada segmento.
+- **Calidad de datos**: revisiones sobre el CSV crudo con la decisión tomada en cada una, valores atípicos, ceros válidos, concentración geográfica y limitaciones.
 - **Datos**: tabla filtrable y exportable.
 
 Todos los filtros (país, nivel, programa, rango de costo) actualizan KPIs, mapa, gráficos y tabla.
@@ -67,3 +69,16 @@ El dataset no trae latitud/longitud. `data/city_coordinates.csv` se genera con `
 ## Nota sobre Plotly
 
 Se fija `plotly<7` porque Plotly 7 eliminó las trazas Mapbox (`scatter_mapbox`) en favor de MapLibre (`scatter_map`). Migrar implica cambiar `go.Scattermapbox` por `go.Scattermap` y `mapbox=` por `map=` en `src/dashboard_figures.py`.
+
+
+## Calidad de datos
+
+`src/data_quality.py` se ejecuta sobre el CSV **crudo** (antes de imputar) y escribe `outputs/tables/data_quality_checks.csv` y `outputs/reports/data_quality.md`. Revisa dimensiones, columnas, nulos, duplicados (idénticos y por clave), tipos, rangos, matrícula = 0, valores atípicos (IQR × 1,5 sobre `Costo_Total`), escala de `Exchange_Rate`, consistencia de categorías, representatividad y cobertura geográfica. Cada hallazgo registra su decisión: los atípicos se marcan (`Atipico` en el dashboard), no se eliminan, y la matrícula 0 se conserva por ser un cero válido (países con universidades públicas sin matrícula).
+
+## Segmentación
+
+`src/clustering.py` (`compute_clusters`) estandariza matrícula, arriendo, duración y costo total, y calcula inercia y silueta para k = 2–8. Guarda `cluster_summary.csv`, `cluster_assignments.csv` y `cluster_profiles.csv`. El pipeline y el dashboard usan la misma función, así que las métricas siempre coinciden. Los notebooks originales de Colab agrupaban sin estandarizar y definían `Total_Cost` como matrícula + arriendo, por lo que sus conclusiones (k = 3) no son comparables con estas (con variables estandarizadas, k = 5 tiene la mayor silueta entre 3, 5 y 7, y el valor es moderado, ≈ 0,43).
+
+## Polígonos de países
+
+`data/countries.geojson` contiene los polígonos (Natural Earth 1:50m, dominio público) de los 71 países del dataset, con `id` igual al nombre usado en el CSV, `ISO3` y `NE_name`. Sirve para mapas coropléticos (`locations="Country"`).
