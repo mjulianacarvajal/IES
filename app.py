@@ -14,12 +14,19 @@ from src.dashboard_data import (
 )
 
 df_all = get_dataset()
+country_costs = read_table("country_costs.csv")
 countries = sorted(df_all["Country"].unique())
 levels = sorted(df_all["Level"].unique())
 programs = sorted(df_all["Program"].unique())
 cmin, cmax = int(df_all["Costo_Total"].min()), int(df_all["Costo_Total"].max())
 
-app = Dash(__name__, title="IES · Costos de educación internacional")
+app = Dash(
+    __name__,
+    title="IES · Costos de educación internacional",
+    external_stylesheets=[
+        "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    ],
+)
 server = app.server  # para gunicorn: gunicorn app:server
 
 CARD = {"background": "#fff", "borderRadius": "8px", "padding": "12px 16px",
@@ -176,8 +183,37 @@ tab_data = dash_table.DataTable(
 
 app.layout = html.Div([
     html.H2("Costos de educación internacional", style={"marginBottom": 0}),
-    html.Div("Análisis exploratorio, segmentación y modelado predictivo · Dash + Plotly Mapbox",
+    html.P("Análisis exploratorio, segmentación y modelado predictivo · Dash + Plotly Mapbox",
              style={"color": "#666"}),
+    html.Details([
+        html.Summary(
+            "Acerca de la autoría de este Dashboard",
+            style={"cursor": "pointer", "fontWeight": 600, "padding": "12px 16px"},
+        ),
+        html.Div([
+            html.P(
+                "Palabras Clave: · Investigación y visualización de datos · Modelado predictivo, Machine Learning · Análisis de costos educativos internacionales",
+                 style={
+                        "textAlign": "right",
+                        "fontStyle": "italic",
+                        "fontSize": "12px",
+                        "color": "#6c757d"
+                    }
+                            ),
+            html.P(
+                "Explora los costos de estudiar en el extranjero mediante un mapa "
+                "interactivo, análisis por país y programa, y modelos de predicción.",
+                style={"margin": "0 0 8px"},
+            ),
+            html.P(
+                "Usa los filtros de país, nivel, programa y costo para actualizar "
+                "los indicadores, gráficos y datos del dashboard. No se incluye el "
+                "resultado de la predicción en los filtros, ya que se calcula con un modelo de ML.",
+                style={"margin": 0},
+            ),
+        ], style={"borderTop": "1px solid #dee2e6", "padding": "12px 16px"}),
+    ], style={"background": "#fff", "border": "1px solid #dee2e6", "borderRadius": "6px",
+              "boxShadow": "0 1px 3px rgba(0,0,0,.08)", "marginTop": "12px"}),
     filters,
     html.Div([kpi("k-n", "Programas"), kpi("k-uni", "Universidades"),
               kpi("k-cost", "Costo total medio"), kpi("k-tuition", "Matrícula media"),
@@ -190,6 +226,26 @@ app.layout = html.Div([
         dcc.Tab(tab_models, label="Modelos y predicción"),
         dcc.Tab(tab_data, label="Datos"),
     ]),
+    html.Footer([
+        html.Div([
+            "Autora: ",
+            html.A([
+                html.I(className="bi bi-github", **{"aria-hidden": "true"}),
+                " María J. Carvajal",
+            ], href="https://github.com/mjulianacarvajal", target="_blank",
+               rel="noopener noreferrer"),
+        ]),
+        html.Div(
+            html.A(
+                "Presentación de Completamente Digital",
+                href="https://docs.google.com/presentation/d/1rDj-HHfbBn_G0qhgDtu3JN1oVWXEBvVj/edit?slide=id.p1",
+                target="_blank",
+                rel="noopener noreferrer",
+            ),
+            style={"marginTop": "6px"},
+        ),
+    ], style={"color": "#666", "fontSize": "13px", "textAlign": "center",
+              "padding": "16px 0 4px"}),
 ], style={"maxWidth": "1400px", "margin": "0 auto", "padding": "16px",
           "fontFamily": "system-ui, sans-serif", "background": "#f5f6f8"})
 
@@ -224,8 +280,10 @@ def update_kpis(c, l, p, cost):
 @app.callback(Output("map", "figure"), *FILTER_INPUTS,
               Input("m-level", "value"), Input("m-metric", "value"), Input("m-style", "value"))
 def update_map(c, l, p, cost, level, metric, style):
-    agg = aggregate_map(filtered(c, l, p, cost), level)
-    return figs.cost_map(agg, metric, style, level)
+    map_data = filtered(c, l, p, cost)
+    agg = aggregate_map(map_data, level)
+    countries_ = map_data["Country"].dropna().unique().tolist()
+    return figs.cost_map(agg, metric, style, level, countries_, country_costs)
 
 
 @app.callback(Output("map-detail", "children"), Input("map", "clickData"), *FILTER_INPUTS)
