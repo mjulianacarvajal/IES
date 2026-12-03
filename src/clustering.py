@@ -3,9 +3,10 @@
 Una sola función (`compute_clusters`) alimenta el pipeline y el dashboard, de modo
 que las métricas publicadas y las mostradas siempre coinciden.
 
-Nota metodológica: los notebooks originales de Colab agrupaban sobre datos SIN
-estandarizar, por lo que Costo_Total (decenas de miles) dominaba la distancia y el
-resultado era casi unidimensional. Aquí las 4 variables se estandarizan.
+Nota metodológica: la silueta de la presentación original (k=3, 0,69) se calculó en un
+notebook con variables SIN estandarizar y con Total_Cost = matrícula + arriendo, donde el
+costo dominaba la distancia. Aquí las 4 variables se estandarizan (como en los notebooks de
+modelos) y las métricas salen de una sola función, por lo que pipeline y dashboard coinciden.
 """
 import pandas as pd
 

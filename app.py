@@ -137,9 +137,9 @@ LIMITATIONS = [
     "reportar los resultados con y sin ellos.",
     "Las combinaciones repetidas de universidad-programa-nivel difieren en costos: se conservan, pero "
     "conviene promediarlas antes de comparar universidades.",
-    "Los notebooks originales de Colab usaban otras definiciones (un 'Total_Cost' = matrícula + arriendo) y "
-    "agrupaban sin estandarizar. Aquí todo usa la misma fórmula y variables estandarizadas, por eso las "
-    "conclusiones de clustering pueden diferir de la presentación.",
+    "La silueta de la presentación original (0,69 con k = 3) se calculó sin estandarizar y con otra "
+    "definición de 'Total_Cost' (matrícula + arriendo). Aquí las variables se estandarizan y el costo total "
+    "tiene una sola definición, por eso las conclusiones de clustering difieren.",
 ]
 
 tab_quality = html.Div([

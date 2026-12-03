@@ -77,7 +77,7 @@ Se fija `plotly<7` porque Plotly 7 eliminó las trazas Mapbox (`scatter_mapbox`)
 
 ## Segmentación
 
-`src/clustering.py` (`compute_clusters`) estandariza matrícula, arriendo, duración y costo total, y calcula inercia y silueta para k = 2–8. Guarda `cluster_summary.csv`, `cluster_assignments.csv` y `cluster_profiles.csv`. El pipeline y el dashboard usan la misma función, así que las métricas siempre coinciden. Los notebooks originales de Colab agrupaban sin estandarizar y definían `Total_Cost` como matrícula + arriendo, por lo que sus conclusiones (k = 3) no son comparables con estas (con variables estandarizadas, k = 5 tiene la mayor silueta entre 3, 5 y 7, y el valor es moderado, ≈ 0,43).
+`src/clustering.py` (`compute_clusters`) estandariza matrícula, arriendo, duración y costo total, y calcula inercia y silueta para k = 2–8. Guarda `cluster_summary.csv`, `cluster_assignments.csv` y `cluster_profiles.csv`. El pipeline y el dashboard usan la misma función, así que las métricas siempre coinciden. La silueta de la presentación original (0,69 con k = 3) viene del notebook `CDatos`, que la calculó sin estandarizar, con `Total_Cost` = matrícula + arriendo y con valores graficados escritos a mano; los notebooks de modelos sí estandarizaban, igual que esta versión. Con las variables estandarizadas, k = 5 tiene la mayor silueta entre 3, 5 y 7 (≈ 0,43, moderada).
 
 ## Polígonos de países
 
