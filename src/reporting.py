@@ -42,10 +42,11 @@ alta capacidad predictiva.
 def generate_profile_report(df):
 
     try:
+        from importlib import import_module
 
-        from ydata_profiling import (
-            ProfileReport
-        )
+        ProfileReport = import_module(
+            "ydata_profiling"
+        ).ProfileReport
 
         profile = ProfileReport(
             df,

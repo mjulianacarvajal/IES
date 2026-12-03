@@ -206,11 +206,24 @@ app.layout = html.Div([
                 style={"margin": "0 0 8px"},
             ),
             html.P(
-                "Usa los filtros de país, nivel, programa y costo para actualizar "
-                "los indicadores, gráficos y datos del dashboard. No se incluye el "
-                "resultado de la predicción en los filtros, ya que se calcula con un modelo de ML.",
-                style={"margin": 0},
-            ),
+    "1. Explora los costos de estudiar en el extranjero: 907 programas, 71 países y 622 universidades. Incluye un mapa interactivo, análisis por país, nivel y programa, segmentación en 5 perfiles de costo, revisión de calidad de datos y predicción del costo total.",
+    style={"margin": 0},
+),
+
+html.P(
+    "Los filtros de país, nivel, programa y costo actualizan los indicadores, gráficos y la tabla de datos. La predicción (Random Forest) no depende de los filtros: se calcula con los datos que ingresas en la pestaña Modelos y predicción.",
+    style={"margin": "8px 0 0 0"},
+),
+
+html.P(
+    "Limitación: el costo total se calcula con matrícula, arriendo, seguro, visa y duración, que también son las variables del modelo; por eso su precisión es alta y no demuestra un patrón nuevo. Los modelos fallan más en los programas baratos y en PhD.",
+    style={
+        "margin": "8px 0 0 0",
+        "fontStyle": "italic",
+        "color": "#6c757d",
+        "fontSize": "0.9rem",
+    },
+),
         ], style={"borderTop": "1px solid #dee2e6", "padding": "12px 16px"}),
     ], style={"background": "#fff", "border": "1px solid #dee2e6", "borderRadius": "6px",
               "boxShadow": "0 1px 3px rgba(0,0,0,.08)", "marginTop": "12px"}),

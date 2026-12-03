@@ -1,5 +1,8 @@
 """Figuras Plotly para el dashboard. Los mapas usan Plotly Mapbox."""
+import json
 import os
+from functools import lru_cache
+from pathlib import Path
 
 import numpy as np
 import plotly.express as px
@@ -28,6 +31,7 @@ METRICS = {
 }
 
 TEMPLATE = "plotly_white"
+COUNTRIES_GEOJSON_FILE = Path(__file__).resolve().parents[1] / "data" / "countries.geojson"
 
 
 def _empty(msg="Sin datos para los filtros seleccionados"):
@@ -39,14 +43,55 @@ def _empty(msg="Sin datos para los filtros seleccionados"):
     return fig
 
 
-def cost_map(agg, metric, style, level):
-    if agg.empty:
+@lru_cache(maxsize=1)
+def _countries_geojson():
+    with COUNTRIES_GEOJSON_FILE.open(encoding="utf-8") as geojson_file:
+        return json.load(geojson_file)
+
+
+def cost_map(agg, metric, style, level, countries, country_costs):
+    if agg.empty and not countries:
         return _empty()
+    if country_costs.empty or not {"Country", "Costo_Total"}.issubset(country_costs.columns):
+        raise ValueError("country_costs debe contener Country y Costo_Total.")
+
+    geojson = _countries_geojson()
+    costs_by_country = country_costs.set_index("Country")["Costo_Total"].astype(float)
+    country_features = [
+        feature for feature in geojson["features"]
+        if feature["properties"]["Country"] in countries
+        and feature["properties"]["Country"] in costs_by_country.index
+    ]
+    country_geojson = {"type": "FeatureCollection", "features": country_features}
+    country_names = [feature["properties"]["Country"] for feature in country_features]
+    country_values = costs_by_country.reindex(country_names)
+
+    fig = go.Figure()
+    if country_features:
+        fig.add_trace(go.Choroplethmapbox(
+            geojson=country_geojson,
+            locations=country_names,
+            featureidkey="properties.Country",
+            z=country_values.tolist(),
+            zmin=float(costs_by_country.min()),
+            zmax=float(costs_by_country.max()),
+            colorscale="YlOrRd",
+            marker_opacity=0.5,
+            marker_line_color="#45606f",
+            marker_line_width=0.6,
+            colorbar=dict(title="Costo medio (USD)", thickness=12),
+            hovertemplate="<b>%{location}</b><br>Costo medio: $%{z:,.0f}<extra></extra>",
+            name="Países",
+        ))
+
+    if agg.empty:
+        return fig
+
     size = agg[metric].astype(float)
     # Escala de burbuja: radio 6-30 px, proporcional al valor.
     span = size.max() - size.min()
     norm = (size - size.min()) / span if span else size * 0 + 0.5
-    fig = go.Figure(go.Scattermapbox(
+    fig.add_trace(go.Scattermapbox(
         lat=agg["lat"], lon=agg["lon"], mode="markers",
         marker=dict(
             size=6 + norm * 24,
