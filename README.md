@@ -67,3 +67,13 @@ El dataset no trae latitud/longitud. `data/city_coordinates.csv` se genera con `
 ## Nota sobre Plotly
 
 Se fija `plotly<7` porque Plotly 7 eliminó las trazas Mapbox (`scatter_mapbox`) en favor de MapLibre (`scatter_map`). Migrar implica cambiar `go.Scattermapbox` por `go.Scattermap` y `mapbox=` por `map=` en `src/dashboard_figures.py`.
+
+## Despliegue en Render
+
+1. En [Render](https://render.com) crea un *Blueprint* desde este repositorio (usa `render.yaml`) o un *Web Service* manual con:
+   - **Branch:** `main`
+   - **Build Command:** `pip install -r requirements-deploy.txt`
+   - **Start Command:** `gunicorn app:server --bind 0.0.0.0:$PORT --workers 1 --timeout 120`
+   - **Variable:** `PYTHON_VERSION=3.12.7` (y, opcional, `MAPBOX_TOKEN`).
+2. `requirements-deploy.txt` instala solo lo que necesita el dashboard; `requirements.txt` incluye además las dependencias del pipeline completo.
+3. El plan gratuito se duerme tras unos minutos sin uso; la primera visita tarda ~1 minuto en despertar.
