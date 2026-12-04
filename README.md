@@ -82,3 +82,11 @@ Se fija `plotly<7` porque Plotly 7 eliminó las trazas Mapbox (`scatter_mapbox`)
 ## Polígonos de países
 
 `data/countries.geojson` contiene los polígonos (Natural Earth 1:50m, dominio público) de los 71 países del dataset, con `id` igual al nombre usado en el CSV, `ISO3` y `NE_name`. Sirve para mapas coropléticos (`locations="Country"`).
+
+### Despliegue en Render
+
+1. En [Render](https://render.com) crea un *Blueprint* desde este repositorio (usa `render.yaml`) o un *Web Service* manual con:
+   - **Build Command:** `pip install -r requirements-deploy.txt`
+   - **Start Command:** `gunicorn app:server --bind 0.0.0.0:$PORT --workers 1 --timeout 120`
+   - **Variable:** `PYTHON_VERSION=3.12.7` (y, opcional, `MAPBOX_TOKEN`).
+2. El plan gratuito se duerme tras unos minutos sin uso; la primera visita tarda ~1 minuto en despertar.
